@@ -1,2705 +1,4011 @@
 {
  "DB Cement Stabilized Rammed Earth (6% 433)": {
   "user_data": {
-   "info": "Mix 433 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935–1942 (2009).\r\n", 
+   "info": "Mix 433 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935\u20131942 (2009).",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
-     47.799999999999997, 
-     95.599999999999994, 
-     143.39999999999998, 
-     191.19999999999999, 
+     0.0,
+     47.8,
+     95.6,
+     143.39999999999998,
+     191.2,
      239.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.010267216981132076, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.012508206130051018,
     "suction_w": [
-     0.0, 
-     1.6545700000000003, 
-     6.6182800000000013, 
-     14.891129999999999, 
-     26.473120000000005, 
-     41.364249999999998, 
-     59.564519999999995, 
-     81.073929999999990, 
-     105.89248000000002, 
-     134.02017000000001, 
-     165.45699999999999
-    ], 
+     0.0,
+     1.6545700000000003,
+     6.618280000000001,
+     14.891129999999999,
+     26.473120000000005,
+     41.36425,
+     59.564519999999995,
+     81.07392999999999,
+     105.89248000000002,
+     134.02017,
+     165.457
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     24.190000000000001
-    ], 
-    "porosity": 0.23899999999999999, 
+     24.19
+    ],
+    "porosity": 0.239,
     "sorption_w": [
-     0.0, 
-     9.9365000000000006, 
-     11.306500000000000, 
-     14.419499999999999, 
-     21.766500000000001, 
-     40.851999999999997, 
-     165.45699999999999
-    ], 
-    "identifier": "DB Cement Stabilized Rammed Earth (6% 433)", 
+     0.0,
+     9.9365,
+     11.3065,
+     14.4195,
+     21.7665,
+     40.852,
+     165.457
+    ],
+    "identifier": "DB Cement Stabilized Rammed Earth (6% 433)",
     "redist_coeff": [
-     0.0, 
-     5.4813053244822045e-10, 
-     6.7434787639980859e-10, 
-     9.5254169355135394e-10, 
-     1.5448417367569618e-09, 
-     2.8766299261950615e-09, 
-     6.1501257277326454e-09, 
-     1.5096768456449209e-08, 
-     4.2548474534908106e-08, 
-     1.3768416471528072e-07, 
-     5.1154517680544646e-07
-    ], 
+     0.0,
+     5.481305324482205e-10,
+     6.743478763998086e-10,
+     9.52541693551354e-10,
+     1.5448417367569618e-09,
+     2.8766299261950615e-09,
+     6.150125727732645e-09,
+     1.509676845644921e-08,
+     4.2548474534908106e-08,
+     1.3768416471528072e-07,
+     5.115451768054465e-07
+    ],
     "conductivity": [
-     1.0100000000000000, 
-     1.1720045716981133, 
-     1.3340091433962264, 
-     1.4960137150943396, 
-     1.6580182867924529, 
+     1.01,
+     1.1720045716981133,
+     1.3340091433962264,
+     1.4960137150943396,
+     1.6580182867924529,
      1.8200228584905658
-    ], 
+    ],
     "sorption_rh": [
-     0.0, 
-     0.32900000000000001, 
-     0.43159999999999998, 
-     0.58199999999999996, 
-     0.75360000000000005, 
-     0.93999999999999995, 
+     0.0,
+     0.329,
+     0.4316,
+     0.582,
+     0.7536,
+     0.94,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     1.6545700000000003, 
-     6.6182800000000013, 
-     14.891129999999999, 
-     26.473120000000005, 
-     41.364249999999998, 
-     59.564519999999995, 
-     81.073929999999990, 
-     105.89248000000002, 
-     134.02017000000001, 
-     165.45699999999999
-    ], 
+     0.0,
+     1.6545700000000003,
+     6.618280000000001,
+     14.891129999999999,
+     26.473120000000005,
+     41.36425,
+     59.564519999999995,
+     81.07392999999999,
+     105.89248000000002,
+     134.02017,
+     165.457
+    ],
     "suction_coeff": [
-     0.0, 
-     5.4813053244822045e-09, 
-     6.7434787639980863e-09, 
-     9.5254169355135386e-09, 
-     1.5448417367569618e-08, 
-     2.8766299261950617e-08, 
-     6.1501257277326457e-08, 
-     1.5096768456449208e-07, 
-     4.2548474534908105e-07, 
-     1.3768416471528072e-06, 
-     5.1154517680544642e-06
-    ]
+     0.0,
+     5.4813053244822045e-09,
+     6.743478763998086e-09,
+     9.525416935513539e-09,
+     1.5448417367569618e-08,
+     2.8766299261950617e-08,
+     6.150125727732646e-08,
+     1.5096768456449208e-07,
+     4.2548474534908105e-07,
+     1.3768416471528072e-06,
+     5.115451768054464e-06
+    ],
+    "info": "Mix 433 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935\u20131942 (2009).",
+    "metadata": {
+     "public": true,
+     "category": "earth",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "Hall & Allinson (2009), Building and Environment 44, 1935-1942"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 1.0558380553631004,
+     "conductivity_dry": 1.01,
+     "density": 2120.0,
+     "specific_heat": 827.36,
+     "porosity": 0.239,
+     "diff_resist": 24.19,
+     "a_value": 0.191970875,
+     "hygric_capacity": 24.159041918805013,
+     "w_ref": 13.524674170548199,
+     "gab": {
+      "m0": 7.030008842747236,
+      "c": 99.99999999999999,
+      "k": 0.8993627864387025,
+      "r2": 0.9990885066316351,
+      "at_bound": [
+       "c"
+      ]
+     },
+     "thermal_effusivity": 1360.861244869827,
+     "thermal_diffusivity": 6.019590245691116e-07,
+     "thermal_depth_1e": 0.12866647404377926,
+     "thermal_depth_1pct": 0.592531010202623,
+     "moisture_effusivity": 2.6343390673050795e-07,
+     "moisture_diffusivity": 9.3914610063514e-10,
+     "moisture_depth_1e": 0.0050821621184324465,
+     "moisture_depth_1pct": 0.02340422146816318,
+     "mbv_ideal": 1.236093987961484,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "interpolated at 54% RH",
+      "diff_resist": "single value",
+      "a_value": "suction coefficient at free saturation",
+      "sorption_points": 4
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 2120.0, 
-  "identifier": "DB Cement Stabilized Rammed Earth (6% 433)", 
-  "display_name": "DB Cement Stabilized Rammed Earth (6%, 433)", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 1.0100000000000000, 
+  },
+  "type": "EnergyMaterial",
+  "density": 2120.0,
+  "identifier": "DB Cement Stabilized Rammed Earth (6% 433)",
+  "display_name": "DB Cement Stabilized Rammed Earth (6%, 433)",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 1.0558380553631004,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 827.36000000000001, 
-  "thickness": 0.29999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 827.36,
+  "thickness": 0.3
+ },
  "DB Vapor Retarder (Sd = 25)": {
   "user_data": {
-   "info": "Source: Ubakus, Majpell 25", 
+   "info": "Source: Ubakus, Majpell 25",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     59523.809523809519
-    ], 
-    "porosity": 0.001, 
+     59523.80952380952
+    ],
+    "porosity": 0.001,
     "sorption_w": [
      0.0
-    ], 
-    "identifier": "DB Vapor Retarder (Sd = 25)", 
+    ],
+    "identifier": "DB Vapor Retarder (Sd = 25)",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
-     0.20000000000000001
-    ], 
+     0.2
+    ],
     "sorption_rh": [
      0.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: Ubakus, Majpell 25",
+    "metadata": {
+     "public": true,
+     "category": "membrane",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "Ubakus, Majpell 25"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.2,
+     "conductivity_dry": 0.2,
+     "density": 121.0,
+     "specific_heat": 1000.0,
+     "porosity": 0.001,
+     "diff_resist": 59523.80952380952,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 155.56349186104046,
+     "thermal_diffusivity": 1.6528925619834712e-06,
+     "thermal_depth_1e": 0.2132083688303651,
+     "thermal_depth_1pct": 0.98186082354075,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 0
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 121.0, 
-  "identifier": "DB Vapor Retarder (Sd = 25)", 
-  "display_name": "DB Vapor Retarder (Sd = 25)", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.20000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 121.0,
+  "identifier": "DB Vapor Retarder (Sd = 25)",
+  "display_name": "DB Vapor Retarder (Sd = 25)",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.2,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1000.0, 
-  "thickness": 0.00042000000000000002
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1000.0,
+  "thickness": 0.00042
+ },
  "DB Softwood": {
   "user_data": {
-   "info": "Source: MASEA, Weichholz", 
+   "info": "Source: MASEA, Weichholz | Fraunhofer-Institut f\u00fcr Bauphysik, WUFI-Datenbank, 2006 | Manufacturer/origin: WUFI",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.14999999999999999, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.144927525792259,
     "suction_w": [
-     0.0, 
-     5.7500000000000009, 
-     23.000000000000004, 
-     51.75, 
-     92.000000000000014, 
-     143.75, 
-     207.0, 
-     281.74999999999994, 
-     368.00000000000006, 
-     465.75000000000006, 
+     0.0,
+     5.750000000000001,
+     23.000000000000004,
+     51.75,
+     92.00000000000001,
+     143.75,
+     207.0,
+     281.74999999999994,
+     368.00000000000006,
+     465.75000000000006,
      575.0
-    ], 
+    ],
     "diff_rh": [
-     0.24937784900000001, 
-     0.49839551599999998, 
-     0.60055661000000005, 
-     0.69973803099999998, 
-     0.90022917899999999, 
-     0.99855930999999998
-    ], 
+     0.249377849,
+     0.498395516,
+     0.60055661,
+     0.699738031,
+     0.900229179,
+     0.99855931
+    ],
     "diff_resist": [
-     180.71428700000001, 
-     64.866076550000002, 
-     44.642871810000003, 
-     29.642856490000000, 
-     20.0, 
-     10.357143510000000
-    ], 
-    "porosity": 0.72999999999999998, 
+     180.714287,
+     64.86607655,
+     44.64287181,
+     29.64285649,
+     20.0,
+     10.35714351
+    ],
+    "porosity": 0.73,
     "sorption_w": [
-     30.303692000000002, 
-     57.660924000000001, 
-     86.559384000000009, 
-     113.14596700000000, 
-     574.0, 
+     30.303692,
+     57.660924,
+     86.55938400000001,
+     113.145967,
+     574.0,
      575.0
-    ], 
-    "identifier": "DB Softwood", 
+    ],
+    "identifier": "DB Softwood",
     "redist_coeff": [
-     0.0, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
-     1.0000000000000001e-16, 
+     0.0,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
+     1.0000000000000001e-16,
      1.0000000000000001e-16
-    ], 
+    ],
     "conductivity": [
-     0.089999999999999997
-    ], 
+     0.09
+    ],
     "sorption_rh": [
-     0.49913977199999998, 
-     0.79892467199999995, 
-     0.89913974600000002, 
-     0.96924724200000001, 
-     0.99935481900000001, 
+     0.499139772,
+     0.798924672,
+     0.899139746,
+     0.969247242,
+     0.999354819,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     5.7500000000000009, 
-     23.000000000000004, 
-     51.75, 
-     92.000000000000014, 
-     143.75, 
-     207.0, 
-     281.74999999999994, 
-     368.00000000000006, 
-     465.75000000000006, 
+     0.0,
+     5.750000000000001,
+     23.000000000000004,
+     51.75,
+     92.00000000000001,
+     143.75,
+     207.0,
+     281.74999999999994,
+     368.00000000000006,
+     465.75000000000006,
      575.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15, 
-     1.0000000000000001e-15
-    ]
+     0.0,
+     1e-15,
+     1e-15,
+     1e-15,
+     1e-15,
+     1e-15,
+     1e-15,
+     1e-15,
+     1e-15,
+     1e-15,
+     1e-15
+    ],
+    "info": "Source: MASEA, Weichholz | Fraunhofer-Institut f\u00fcr Bauphysik, WUFI-Datenbank, 2006 | Manufacturer/origin: WUFI",
+    "metadata": {
+     "public": true,
+     "category": "wood",
+     "hygroscopic": true,
+     "capillary_active": false,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Weichholz, data from Fraunhofer IBP",
+      "Fraunhofer-Institut f\u00fcr Bauphysik, WUFI-Datenbank, 2006",
+      "Manufacturer/origin: WUFI"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.09,
+     "conductivity_dry": 0.09,
+     "density": 400.0,
+     "specific_heat": 1500.0,
+     "porosity": 0.73,
+     "diff_resist": 56.630299454327414,
+     "a_value": null,
+     "hygric_capacity": 56.77562515855061,
+     "w_ref": 31.708379439364702,
+     "gab": {
+      "m0": 16.461616831543544,
+      "c": 99.99999999999999,
+      "k": 0.9005013133273763,
+      "r2": 0.9991974627484577,
+      "at_bound": [
+       "c"
+      ]
+     },
+     "thermal_effusivity": 232.379000772445,
+     "thermal_diffusivity": 1.5e-07,
+     "thermal_depth_1e": 0.06422846818149976,
+     "thermal_depth_1pct": 0.2957830267611275,
+     "moisture_effusivity": 2.6394065275799994e-07,
+     "moisture_diffusivity": 1.7070174168619133e-10,
+     "moisture_depth_1e": 0.002166710615193583,
+     "moisture_depth_1pct": 0.009978071126753404,
+     "mbv_ideal": 1.2384717597744612,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "not available",
+      "sorption_points": 3
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 400.0, 
-  "identifier": "DB Softwood", 
-  "display_name": "DB Softwood", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.089999999999999997, 
+  },
+  "type": "EnergyMaterial",
+  "density": 400.0,
+  "identifier": "DB Softwood",
+  "display_name": "DB Softwood",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.09,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1500.0, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1500.0,
   "thickness": 0.02
- }, 
+ },
  "DB OSB3": {
   "user_data": {
-   "info": "Source: MASEA, OSB/3", 
+   "info": "Source: MASEA, OSB/3 | Beuth Verlag, DIN EN 12524, 2004 | Manufacturer/origin: Kronospan, 2003",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.15915966386554622, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.16134453781512606,
     "suction_w": [
-     0.0, 
-     8.1400000000000023, 
-     32.560000000000009, 
-     73.259999999999991, 
-     130.24000000000004, 
-     203.5, 
-     293.03999999999996, 
-     398.85999999999996, 
-     520.96000000000015, 
-     659.34000000000003, 
+     0.0,
+     8.140000000000002,
+     32.56000000000001,
+     73.25999999999999,
+     130.24000000000004,
+     203.5,
+     293.03999999999996,
+     398.85999999999996,
+     520.9600000000002,
+     659.34,
      814.0
-    ], 
+    ],
     "diff_rh": [
-     0.0, 
-     0.26000000000000001, 
-     0.63, 
-     0.71999999999999997
-    ], 
+     0.0,
+     0.26,
+     0.63,
+     0.72
+    ],
     "diff_resist": [
-     165.0, 
-     165.0, 
-     117.0, 
+     165.0,
+     165.0,
+     117.0,
      96.0
-    ], 
-    "porosity": 0.52200000000000002, 
+    ],
+    "porosity": 0.522,
     "sorption_w": [
-     0.0, 
-     97.0, 
-     130.0, 
-     810.0, 
-     814.0
-    ], 
-    "identifier": "DB OSB3", 
+     0.0,
+     96.0,
+     126.3,
+     813.8
+    ],
+    "identifier": "DB OSB3",
     "redist_coeff": [
-     0.0, 
-     2.4580730097392101e-15, 
-     3.0240904602589504e-15, 
-     4.2716413134512703e-15, 
-     6.9277910144508356e-15, 
-     1.2900150533497494e-14, 
-     2.758003278948961e-14, 
-     6.7700952383245677e-14, 
-     1.9080720862728752e-13, 
-     6.1744002408238393e-13, 
+     0.0,
+     2.45807300973921e-15,
+     3.0240904602589504e-15,
+     4.27164131345127e-15,
+     6.9277910144508356e-15,
+     1.2900150533497494e-14,
+     2.758003278948961e-14,
+     6.770095238324568e-14,
+     1.9080720862728752e-13,
+     6.174400240823839e-13,
      2.2940072080121217e-12
-    ], 
+    ],
     "conductivity": [
      0.13
-    ], 
+    ],
     "sorption_rh": [
-     0.0, 
-     0.80000000000000004, 
-     0.93000000000000005, 
-     0.98999999999999999, 
+     0.0,
+     0.8,
+     0.93,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     8.1400000000000023, 
-     32.560000000000009, 
-     73.259999999999991, 
-     130.24000000000004, 
-     203.5, 
-     293.03999999999996, 
-     398.85999999999996, 
-     520.96000000000015, 
-     659.34000000000003, 
+     0.0,
+     8.140000000000002,
+     32.56000000000001,
+     73.25999999999999,
+     130.24000000000004,
+     203.5,
+     293.03999999999996,
+     398.85999999999996,
+     520.9600000000002,
+     659.34,
      814.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     2.4580730097392101e-14, 
-     3.0240904602589503e-14, 
-     4.2716413134512701e-14, 
-     6.9277910144508356e-14, 
-     1.2900150533497493e-13, 
-     2.758003278948961e-13, 
-     6.7700952383245677e-13, 
-     1.9080720862728751e-12, 
-     6.1744002408238393e-12, 
+     0.0,
+     2.45807300973921e-14,
+     3.02409046025895e-14,
+     4.27164131345127e-14,
+     6.927791014450836e-14,
+     1.2900150533497493e-13,
+     2.758003278948961e-13,
+     6.770095238324568e-13,
+     1.908072086272875e-12,
+     6.174400240823839e-12,
      2.2940072080121218e-11
-    ]
+    ],
+    "info": "Source: MASEA, OSB/3 | Beuth Verlag, DIN EN 12524, 2004 | Manufacturer/origin: Kronospan, 2003",
+    "metadata": {
+     "public": true,
+     "category": "wood",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, OSB/3, data from Fraunhofer IBP",
+      "Beuth Verlag, DIN EN 12524, 2004",
+      "Manufacturer/origin: Kronospan, 2003"
+     ],
+     "notes": "Corrected values: hygro.sorption_rh: 99% RH is not in the source; hygro.sorption_w: Differs from the source"
+    },
+    "scalars": {
+     "conductivity": 0.13,
+     "conductivity_dry": 0.13,
+     "density": 595.0,
+     "specific_heat": 1700.0,
+     "porosity": 0.522,
+     "diff_resist": 128.67567567567568,
+     "a_value": 0.002,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 362.6223931309262,
+     "thermal_diffusivity": 1.2852199703410777e-07,
+     "thermal_depth_1e": 0.05945257473171944,
+     "thermal_depth_1pct": 0.27378922463474337,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "MASEA",
+      "sorption_points": 1
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 595.0, 
-  "identifier": "DB OSB3", 
-  "display_name": "DB OSB3", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.13, 
+  },
+  "type": "EnergyMaterial",
+  "density": 595.0,
+  "identifier": "DB OSB3",
+  "display_name": "DB OSB3",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.13,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1700.0, 
-  "thickness": 0.014999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1700.0,
+  "thickness": 0.015
+ },
  "DB Linoleum": {
   "user_data": {
-   "info": "Source: DIN EN ISO 10456", 
+   "info": "Source: DIN EN ISO 10456",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
-     0.0, 
-     0.26500000000000001, 
-     0.71499999999999997
-    ], 
+     0.0,
+     0.265,
+     0.715
+    ],
     "diff_resist": [
-     1000.0, 
-     1000.0, 
+     1000.0,
+     1000.0,
      800.0
-    ], 
-    "porosity": 0.10000000000000001, 
+    ],
+    "porosity": 0.1,
     "sorption_w": [
-     0.0, 
-     0.0054945054945055001, 
-     0.01234567901234569, 
-     0.021126760563380306, 
-     0.032786885245901676, 
-     0.049019607843137303, 
-     0.059782608695652245, 
-     0.073170731707317138, 
-     0.090277777777777887, 
-     0.11290322580645169, 
-     0.14423076923076938, 
-     0.19047619047619072, 
-     0.26562500000000022, 
-     0.40909090909090956, 
-     0.45500000000000057, 
-     0.51111111111111185, 
-     0.58125000000000093, 
-     0.67142857142857149, 
-     0.79166666666666674, 
-     0.96000000000000019, 
-     1.2125000000000001, 
-     1.6333333333333335, 
-     2.4750000000000005, 
-     5.0000000000000009
-    ], 
-    "identifier": "DB Linoleum", 
+     0.0,
+     0.0054945054945055,
+     0.01234567901234569,
+     0.021126760563380306,
+     0.032786885245901676,
+     0.0490196078431373,
+     0.059782608695652245,
+     0.07317073170731714,
+     0.09027777777777789,
+     0.11290322580645169,
+     0.14423076923076938,
+     0.19047619047619072,
+     0.2656250000000002,
+     0.40909090909090956,
+     0.45500000000000057,
+     0.5111111111111118,
+     0.5812500000000009,
+     0.6714285714285715,
+     0.7916666666666667,
+     0.9600000000000002,
+     1.2125000000000001,
+     1.6333333333333335,
+     2.4750000000000005,
+     5.000000000000001
+    ],
+    "identifier": "DB Linoleum",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
-     0.17000000000000001
-    ], 
+     0.17
+    ],
     "sorption_rh": [
-     0.0, 
-     0.10000000000000001, 
-     0.20000000000000001, 
-     0.29999999999999999, 
-     0.40000000000000002, 
-     0.5, 
-     0.55000000000000004, 
-     0.59999999999999998, 
-     0.65000000000000002, 
-     0.69999999999999996, 
-     0.75, 
-     0.80000000000000004, 
-     0.84999999999999998, 
-     0.90000000000000002, 
-     0.91000000000000003, 
-     0.92000000000000004, 
-     0.93000000000000005, 
-     0.93999999999999995, 
-     0.94999999999999996, 
-     0.95999999999999996, 
-     0.96999999999999997, 
-     0.97999999999999998, 
-     0.98999999999999999, 
+     0.0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.55,
+     0.6,
+     0.65,
+     0.7,
+     0.75,
+     0.8,
+     0.85,
+     0.9,
+     0.91,
+     0.92,
+     0.93,
+     0.94,
+     0.95,
+     0.96,
+     0.97,
+     0.98,
+     0.99,
      1.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: DIN EN ISO 10456",
+    "metadata": {
+     "public": true,
+     "category": "flooring and cladding",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [
+      "sorption"
+     ],
+     "sources": [
+      "DIN EN ISO 10456"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.17,
+     "conductivity_dry": 0.17,
+     "density": 1200.0,
+     "specific_heat": 1400.0,
+     "porosity": 0.1,
+     "diff_resist": 877.7777777777777,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 534.4155686354956,
+     "thermal_diffusivity": 1.011904761904762e-07,
+     "thermal_depth_1e": 0.052753557814274474,
+     "thermal_depth_1pct": 0.24293911165109594,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "not available",
+      "sorption_points": 13
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 1200.0, 
-  "identifier": "DB Linoleum", 
-  "display_name": "DB Linoleum", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.17000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 1200.0,
+  "identifier": "DB Linoleum",
+  "display_name": "DB Linoleum",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.17,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1400.0, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1400.0,
   "thickness": 0.01
- }, 
+ },
  "DB Plywood": {
   "user_data": {
-   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf", 
+   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
+     0.0,
      500.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.050000000000000003, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.18261911764705882,
     "suction_w": [
      0.0
-    ], 
+    ],
     "diff_rh": [
-     0.0, 
-     0.5, 
+     0.0,
+     0.5,
      1.0
-    ], 
+    ],
     "diff_resist": [
-     700.0, 
-     200.0, 
+     700.0,
+     200.0,
      20.0
-    ], 
-    "porosity": 0.5, 
+    ],
+    "porosity": 0.5,
     "sorption_w": [
-     3.7124999999999999, 
-     3.7400000000000002, 
-     5.8025000000000002, 
-     5.8300000000000001, 
-     7.7824999999999998, 
-     7.8099999999999996, 
-     10.367500000000000, 
-     10.367500000000000, 
-     13.117500000000000, 
-     13.117500000000000, 
-     14.712500000000000, 
-     15.345000000000001
-    ], 
-    "identifier": "DB Plywood", 
+     35.775,
+     36.04,
+     55.915,
+     56.18,
+     74.995,
+     75.26,
+     99.905,
+     99.905,
+     126.405,
+     126.405,
+     141.775,
+     147.87
+    ],
+    "identifier": "DB Plywood",
     "redist_coeff": [
      0.0
-    ], 
+    ],
     "conductivity": [
-     0.10000000000000001, 
+     0.1,
      0.25
-    ], 
+    ],
     "sorption_rh": [
-     0.20150000000000001, 
-     0.20300000000000001, 
-     0.435, 
-     0.439, 
-     0.64949999999999997, 
-     0.65149999999999997, 
-     0.82150000000000001, 
-     0.82499999999999996, 
-     0.92149999999999999, 
-     0.92500000000000004, 
-     0.95750000000000002, 
-     0.96050000000000002
-    ], 
+     0.2015,
+     0.203,
+     0.435,
+     0.439,
+     0.6495,
+     0.6515,
+     0.8215,
+     0.825,
+     0.9215,
+     0.925,
+     0.9575,
+     0.9605
+    ],
     "redist_w": [
      0.0
-    ], 
+    ],
     "suction_coeff": [
      0.0
-    ]
+    ],
+    "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
+    "metadata": {
+     "public": true,
+     "category": "wood",
+     "hygroscopic": true,
+     "capillary_active": false,
+     "estimated": [
+      "sorption"
+     ],
+     "sources": [
+      "EnergyPlus Reference DataSets, MoistureMaterials.idf"
+     ],
+     "notes": "Corrected values: hygro.sorption_w: All source values are round numbers when divided by 55 kg/m3 (density of cellulose) instead of 530 kg/m3"
+    },
+    "scalars": {
+     "conductivity": 0.1,
+     "conductivity_dry": 0.1,
+     "density": 530.0,
+     "specific_heat": 1880.0,
+     "porosity": 0.5,
+     "diff_resist": 185.6,
+     "a_value": 0.0,
+     "hygric_capacity": 92.37691094021997,
+     "w_ref": 64.41673880896387,
+     "gab": {
+      "m0": 45.590157166236416,
+      "c": 13.169891639515772,
+      "k": 0.6898474444108242,
+      "r2": 0.9996768439749586,
+      "at_bound": []
+     },
+     "thermal_effusivity": 315.6580428248265,
+     "thermal_diffusivity": 1.0036130068245685e-07,
+     "thermal_depth_1e": 0.052536976489546285,
+     "thermal_depth_1pct": 0.24194171779161588,
+     "moisture_effusivity": 1.8596982603165044e-07,
+     "moisture_diffusivity": 3.201159605528205e-11,
+     "moisture_depth_1e": 0.0009382867833097418,
+     "moisture_depth_1pct": 0.004320970320404692,
+     "mbv_ideal": 0.8726142612125052,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "zero liquid transport in the source",
+      "sorption_points": 8
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 530.0, 
-  "identifier": "DB Plywood", 
-  "display_name": "DB Plywood", 
-  "roughness": "Rough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.14000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 530.0,
+  "identifier": "DB Plywood",
+  "display_name": "DB Plywood",
+  "roughness": "Rough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.14,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1880.0, 
-  "thickness": 0.025000000000000001
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1880.0,
+  "thickness": 0.025
+ },
  "DB Dispersion Paint": {
   "user_data": {
-   "info": "Source: MASEA, Dispersionsfarbe", 
+   "info": "Source: MASEA, Dispersionsfarbe | Manufacturer/origin: Musterrzeptur, 2005",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
      16000.0
-    ], 
-    "porosity": 0.001, 
+    ],
+    "porosity": 0.001,
     "sorption_w": [
      0.0
-    ], 
-    "identifier": "DB Dispersion Paint", 
+    ],
+    "identifier": "DB Dispersion Paint",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
      0.25
-    ], 
+    ],
     "sorption_rh": [
      0.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: MASEA, Dispersionsfarbe | Manufacturer/origin: Musterrzeptur, 2005",
+    "metadata": {
+     "public": true,
+     "category": "coating",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Dispersionsfarbe, data from Fraunhofer IBP",
+      "Manufacturer/origin: Musterrzeptur, 2005"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.25,
+     "conductivity_dry": 0.25,
+     "density": 2000.0,
+     "specific_heat": 1250.0,
+     "porosity": 0.001,
+     "diff_resist": 16000.0,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 790.5694150420949,
+     "thermal_diffusivity": 1e-07,
+     "thermal_depth_1e": 0.052442324668419804,
+     "thermal_depth_1pct": 0.2415058300469147,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 0
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 2000.0, 
-  "identifier": "DB Dispersion Paint", 
-  "display_name": "DB Dispersion Paint", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.25, 
+  },
+  "type": "EnergyMaterial",
+  "density": 2000.0,
+  "identifier": "DB Dispersion Paint",
+  "display_name": "DB Dispersion Paint",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.25,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1250.0, 
-  "thickness": 0.00014999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1250.0,
+  "thickness": 0.00015
+ },
  "DB XPS": {
   "user_data": {
-   "info": "Source: MASEA, XPS Extrudierter Polystyrol-Hartschaum 1 (Kernschicht)", 
+   "info": "Source: MASEA, XPS Extrudierter Polystyrol-Hartschaum 1 (Kernschicht) | Beuth Verlag, DIN EN 12524, 2004 | Herstellerangabe, Hersteller, 2006 | Manufacturer/origin: DOW-Roofmate SLA-100 mm, 2003",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
      70.0
-    ], 
-    "porosity": 0.94999999999999996, 
+    ],
+    "porosity": 0.95,
     "sorption_w": [
-     0.0, 
-     0.052197802197802241, 
-     0.11728395061728404, 
-     0.20070422535211285, 
-     0.31147540983606586, 
-     0.46568627450980432, 
-     0.56793478260869623, 
-     0.69512195121951281, 
-     0.85763888888888973, 
-     1.0725806451612911, 
-     1.3701923076923088, 
-     1.8095238095238115, 
-     2.5234375000000018, 
-     3.8863636363636402, 
-     4.3225000000000051, 
-     4.8555555555555614, 
-     5.5218750000000076, 
-     6.378571428571429, 
-     7.5208333333333330, 
-     9.1199999999999992, 
-     11.518749999999999, 
-     15.516666666666667, 
-     23.512499999999999, 
+     0.0,
+     0.05219780219780224,
+     0.11728395061728404,
+     0.20070422535211285,
+     0.31147540983606586,
+     0.4656862745098043,
+     0.5679347826086962,
+     0.6951219512195128,
+     0.8576388888888897,
+     1.0725806451612911,
+     1.3701923076923088,
+     1.8095238095238115,
+     2.5234375000000018,
+     3.8863636363636402,
+     4.322500000000005,
+     4.855555555555561,
+     5.521875000000008,
+     6.378571428571429,
+     7.520833333333333,
+     9.12,
+     11.518749999999999,
+     15.516666666666667,
+     23.5125,
      47.5
-    ], 
-    "identifier": "DB XPS", 
+    ],
+    "identifier": "DB XPS",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
-     0.040000000000000001
-    ], 
+     0.036
+    ],
     "sorption_rh": [
-     0.0, 
-     0.10000000000000001, 
-     0.20000000000000001, 
-     0.29999999999999999, 
-     0.40000000000000002, 
-     0.5, 
-     0.55000000000000004, 
-     0.59999999999999998, 
-     0.65000000000000002, 
-     0.69999999999999996, 
-     0.75, 
-     0.80000000000000004, 
-     0.84999999999999998, 
-     0.90000000000000002, 
-     0.91000000000000003, 
-     0.92000000000000004, 
-     0.93000000000000005, 
-     0.93999999999999995, 
-     0.94999999999999996, 
-     0.95999999999999996, 
-     0.96999999999999997, 
-     0.97999999999999998, 
-     0.98999999999999999, 
+     0.0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.55,
+     0.6,
+     0.65,
+     0.7,
+     0.75,
+     0.8,
+     0.85,
+     0.9,
+     0.91,
+     0.92,
+     0.93,
+     0.94,
+     0.95,
+     0.96,
+     0.97,
+     0.98,
+     0.99,
      1.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: MASEA, XPS Extrudierter Polystyrol-Hartschaum 1 (Kernschicht) | Beuth Verlag, DIN EN 12524, 2004 | Herstellerangabe, Hersteller, 2006 | Manufacturer/origin: DOW-Roofmate SLA-100 mm, 2003",
+    "metadata": {
+     "public": true,
+     "category": "insulation",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [
+      "sorption"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, XPS Extrudierter Polystyrol-Hartschaum 1 (Kernschicht), data from Fraunhofer IBP",
+      "Beuth Verlag, DIN EN 12524, 2004",
+      "Herstellerangabe, Hersteller, 2006",
+      "Manufacturer/origin: DOW-Roofmate SLA-100 mm, 2003"
+     ],
+     "notes": "Corrected values: conductivity: Rounded value; hygro.conductivity: Rounded value"
+    },
+    "scalars": {
+     "conductivity": 0.036,
+     "conductivity_dry": 0.036,
+     "density": 34.0,
+     "specific_heat": 1450.0,
+     "porosity": 0.95,
+     "diff_resist": 70.0,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 42.1283752357007,
+     "thermal_diffusivity": 7.302231237322514e-07,
+     "thermal_depth_1e": 0.14171301099230202,
+     "thermal_depth_1pct": 0.6526125331883519,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 13
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 34.0, 
-  "identifier": "DB XPS", 
-  "display_name": "DB XPS", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.040000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 34.0,
+  "identifier": "DB XPS",
+  "display_name": "DB XPS",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.036,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1450.0, 
-  "thickness": 0.059999999999999998
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1450.0,
+  "thickness": 0.06
+ },
  "DB Plasterboard": {
   "user_data": {
-   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf", 
+   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
+     0.0,
      650.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.10000000000000001, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.00986842105263158,
     "suction_w": [
-     0.0, 
-     60.0, 
-     100.0, 
-     160.0, 
-     240.0, 
-     320.0, 
-     360.0, 
-     380.0, 
+     0.0,
+     60.0,
+     100.0,
+     160.0,
+     240.0,
+     320.0,
+     360.0,
+     380.0,
      400.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     8.3000000000000007
-    ], 
-    "porosity": 0.65000000000000002, 
+     8.3
+    ],
+    "porosity": 0.65,
     "sorption_w": [
-     0.748, 
-     1.0400000000000000, 
-     1.2400000000000000, 
-     1.5600000000000001, 
-     1.9199999999999999, 
-     2.7200000000000002
-    ], 
-    "identifier": "DB Plasterboard", 
+     0.85,
+     2.55,
+     3.825,
+     5.1,
+     8.075,
+     9.35,
+     16.15,
+     23.375
+    ],
+    "identifier": "DB Plasterboard",
     "redist_coeff": [
-     0.0, 
-     3e-09, 
-     8.0000000000000005e-09, 
-     8.0000000000000005e-09, 
-     1.3000000000000001e-08, 
-     9.9999999999999995e-08, 
-     2.9999999999999999e-07, 
-     6.9999999999999997e-07, 
-     9.9999999999999995e-07
-    ], 
+     0.0,
+     3e-09,
+     8e-09,
+     8e-09,
+     1.3e-08,
+     1e-07,
+     3e-07,
+     7e-07,
+     1e-06
+    ],
     "conductivity": [
-     0.20000000000000001, 
-     1.4239999999999999
-    ], 
+     0.2,
+     1.424
+    ],
     "sorption_rh": [
-     0.20200000000000001, 
-     0.4325, 
-     0.64649999999999996, 
-     0.84650000000000003, 
-     0.94799999999999995, 
-     0.97799999999999998
-    ], 
+     0.113,
+     0.328,
+     0.432,
+     0.576,
+     0.786,
+     0.843,
+     0.936,
+     0.973
+    ],
     "redist_w": [
-     0.0, 
-     60.0, 
-     100.0, 
-     160.0, 
-     240.0, 
-     320.0, 
-     360.0, 
-     380.0, 
+     0.0,
+     60.0,
+     100.0,
+     160.0,
+     240.0,
+     320.0,
+     360.0,
+     380.0,
      400.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     3e-09, 
-     9.9999999999999995e-08, 
-     9.9999999999999995e-08, 
-     1.1999999999999999e-07, 
-     2.2000000000000001e-07, 
-     5.9999999999999997e-07, 
-     8.9999999999999996e-07, 
-     4.4999999999999998e-07
-    ]
+     0.0,
+     3e-09,
+     1e-07,
+     1e-07,
+     1.2e-07,
+     2.2e-07,
+     6e-07,
+     9e-07,
+     4.5e-07
+    ],
+    "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
+    "metadata": {
+     "public": true,
+     "category": "gypsum",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [],
+     "sources": [
+      "EnergyPlus Reference DataSets, MoistureMaterials.idf"
+     ],
+     "notes": "Corrected values: hygro.sorption_rh: Stored isotherm belongs to Glass Fiber insulation; hygro.sorption_w: Stored isotherm belongs to Glass Fiber insulation"
+    },
+    "scalars": {
+     "conductivity": 0.2,
+     "conductivity_dry": 0.2,
+     "density": 850.0,
+     "specific_heat": 850.0,
+     "porosity": 0.65,
+     "diff_resist": 8.3,
+     "a_value": 0.13764944032233706,
+     "hygric_capacity": 11.062314057846905,
+     "w_ref": 4.728595991163741,
+     "gab": {
+      "m0": 5.299422056628285,
+      "c": 2.252773276829704,
+      "k": 0.6781550892305211,
+      "r2": 0.998583699250654,
+      "at_bound": []
+     },
+     "thermal_effusivity": 380.13155617496426,
+     "thermal_diffusivity": 2.768166089965398e-07,
+     "thermal_depth_1e": 0.08725252563347342,
+     "thermal_depth_1pct": 0.40181272969943355,
+     "moisture_effusivity": 3.043222447805116e-07,
+     "moisture_diffusivity": 5.97756984188794e-09,
+     "moisture_depth_1e": 0.01282166024229053,
+     "moisture_depth_1pct": 0.059045927482665204,
+     "mbv_ideal": 1.4279517084372708,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "suction coefficient at free saturation",
+      "sorption_points": 6
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 850.0, 
-  "identifier": "DB Plasterboard", 
-  "display_name": "DB Plasterboard", 
-  "roughness": "Rough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.59999999999999998, 
-  "conductivity": 0.20000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 850.0,
+  "identifier": "DB Plasterboard",
+  "display_name": "DB Plasterboard",
+  "roughness": "Rough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.6,
+  "conductivity": 0.2,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 850.0, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 850.0,
   "thickness": 0.012
- }, 
+ },
  "DB Glass Fiber Insulation": {
   "user_data": {
-   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf", 
+   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.10000000000000001, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.01857,
     "suction_w": [
      0.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     1.2543000000000000
-    ], 
-    "porosity": 0.94999999999999996, 
+     1.2543
+    ],
+    "porosity": 0.95,
     "sorption_w": [
-     0.748, 
-     1.0400000000000000, 
-     1.2400000000000000, 
-     1.5600000000000001, 
-     1.9199999999999999, 
-     2.7200000000000002
-    ], 
-    "identifier": "DB Glass Fiber Insulation", 
+     0.748,
+     1.04,
+     1.24,
+     1.56,
+     1.92,
+     2.72
+    ],
+    "identifier": "DB Glass Fiber Insulation",
     "redist_coeff": [
      0.0
-    ], 
+    ],
     "conductivity": [
-     0.040000000000000001
-    ], 
+     0.04
+    ],
     "sorption_rh": [
-     0.20200000000000001, 
-     0.4325, 
-     0.64649999999999996, 
-     0.84650000000000003, 
-     0.94799999999999995, 
-     0.97799999999999998
-    ], 
+     0.202,
+     0.4325,
+     0.6465,
+     0.8465,
+     0.948,
+     0.978
+    ],
     "redist_w": [
      0.0
-    ], 
+    ],
     "suction_coeff": [
      0.0
-    ]
+    ],
+    "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
+    "metadata": {
+     "public": true,
+     "category": "insulation",
+     "hygroscopic": true,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "EnergyPlus Reference DataSets, MoistureMaterials.idf"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.04,
+     "conductivity_dry": 0.04,
+     "density": 80.0,
+     "specific_heat": 840.0,
+     "porosity": 0.95,
+     "diff_resist": 1.2543,
+     "a_value": 0.0,
+     "hygric_capacity": 1.1221353104208398,
+     "w_ref": 1.1357997370737154,
+     "gab": {
+      "m0": 0.8738900756960837,
+      "c": 26.68765064174774,
+      "k": 0.5446049165458643,
+      "r2": 0.9971937657201093,
+      "at_bound": []
+     },
+     "thermal_effusivity": 51.84592558726288,
+     "thermal_diffusivity": 5.952380952380953e-07,
+     "thermal_depth_1e": 0.12794617117375387,
+     "thermal_depth_1pct": 0.5892138929007003,
+     "moisture_effusivity": 2.493283460999758e-07,
+     "moisture_diffusivity": 3.8994385829691303e-07,
+     "moisture_depth_1e": 0.10355783851153454,
+     "moisture_depth_1pct": 0.47690147043868825,
+     "mbv_ideal": 1.1699073724698654,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "zero liquid transport in the source",
+      "sorption_points": 4
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 80.0, 
-  "identifier": "DB Glass Fiber Insulation", 
-  "display_name": "DB Glass Fiber Insulation", 
-  "roughness": "Rough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.040000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 80.0,
+  "identifier": "DB Glass Fiber Insulation",
+  "display_name": "DB Glass Fiber Insulation",
+  "roughness": "Rough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.04,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 840.0, 
-  "thickness": 1.0029999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 840.0,
+  "thickness": 1.003
+ },
  "DB Earth Plaster": {
   "user_data": {
-   "info": "Source: MASEA, Lehmputz (extracted from XML instead of HTML)", 
+   "info": "Source: MASEA, Lehmputz (extracted from XML instead of HTML) | Beuth Verlag, DIN EN 12524, 2004 | Beuth Verlag, DIN V 4108-4, 2004",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.012417437252311758,
     "suction_w": [
-     0.0, 
-     18.800000000000001, 
+     0.0,
+     18.8,
      294.0
-    ], 
+    ],
     "diff_rh": [
-     0.26500000000000001, 
-     0.71499999999999997
-    ], 
+     0.265,
+     0.715
+    ],
     "diff_resist": [
-     11.300000000000001, 
-     9.5999999999999996
-    ], 
-    "porosity": 0.42399999999999999, 
+     11.3,
+     9.6
+    ],
+    "porosity": 0.424,
     "sorption_w": [
-     0.0, 
-     13.0, 
-     18.0, 
-     25.399999999999999, 
+     0.0,
+     13.0,
+     18.8,
+     25.4,
      294.0
-    ], 
-    "identifier": "DB Earth Plaster", 
+    ],
+    "identifier": "DB Earth Plaster",
     "redist_coeff": [
-     0.0, 
-     6.9999999999999996e-10, 
-     8.0000000000000007e-05
-    ], 
+     0.0,
+     2e-11,
+     7.698e-09
+    ],
     "conductivity": [
-     0.65000000000000002
-    ], 
+     0.65
+    ],
     "sorption_rh": [
-     0.0, 
-     0.65000000000000002, 
-     0.80000000000000004, 
-     0.93000000000000005, 
+     0.0,
+     0.65,
+     0.8,
+     0.93,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     18.800000000000001, 
+     0.0,
+     18.8,
      294.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     2.0000000000000001e-10, 
-     7.6980000000000005e-08
-    ]
+     0.0,
+     2e-10,
+     7.698e-08
+    ],
+    "info": "Source: MASEA, Lehmputz (extracted from XML instead of HTML) | Beuth Verlag, DIN EN 12524, 2004 | Beuth Verlag, DIN V 4108-4, 2004",
+    "metadata": {
+     "public": true,
+     "category": "earth",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "redistribution"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Lehmputz, data from Fraunhofer IBP",
+      "Beuth Verlag, DIN EN 12524, 2004",
+      "Beuth Verlag, DIN V 4108-4, 2004"
+     ],
+     "notes": "Corrected values: hygro.sorption_w: Typo at 80% RH; hygro.redist_coeff: Redistribution is 1000 times higher than suction in MASEA. Replaced with suction/10"
+    },
+    "scalars": {
+     "conductivity": 0.65,
+     "conductivity_dry": 0.65,
+     "density": 1514.0,
+     "specific_heat": 1000.0,
+     "porosity": 0.424,
+     "diff_resist": 10.261111111111111,
+     "a_value": 0.04666666666666666,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 992.0181449953423,
+     "thermal_diffusivity": 4.2932628797886396e-07,
+     "thermal_depth_1e": 0.1086614949321948,
+     "thermal_depth_1pct": 0.5004046768266396,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "MASEA",
+      "sorption_points": 2
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 1514.0, 
-  "identifier": "DB Earth Plaster", 
-  "display_name": "DB Earth Plaster", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.65000000000000002, 
+  },
+  "type": "EnergyMaterial",
+  "density": 1514.0,
+  "identifier": "DB Earth Plaster",
+  "display_name": "DB Earth Plaster",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.65,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1000.0, 
-  "thickness": 0.0050000000000000001
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1000.0,
+  "thickness": 0.005
+ },
  "DB Rammed Earth": {
   "user_data": {
-   "info": "Source: Losini, A. E. et al. Extended hygrothermal characterization of unstabilized rammed earth for modern construction. Construction and Building Materials 409, 133904 (2023).\r\n", 
+   "info": "Source: Losini, A. E. et al. Extended hygrothermal characterization of unstabilized rammed earth for modern construction. Construction and Building Materials 409, 133904 (2023).",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
-     6.2699999999999996, 
-     15.970000000000001, 
-     23.859999999999999, 
-     32.350000000000001, 
-     40.840000000000003, 
-     71.379999999999995
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.040000000000000001, 
+     0.0,
+     6.27,
+     15.97,
+     23.86,
+     32.35,
+     40.84,
+     71.38
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.021587073608617596,
     "suction_w": [
-     0.0, 
-     51.460914000000002, 
-     55.788884000000003, 
-     60.427518999999997, 
-     64.906402000000000, 
-     69.578136000000001, 
-     73.607478999999998, 
-     78.499960999999999, 
-     84.139303999999996
-    ], 
+     0.0,
+     51.460914,
+     55.788884,
+     60.427519,
+     64.906402,
+     69.578136,
+     73.607479,
+     78.499961,
+     84.139304
+    ],
     "diff_rh": [
-     0.055, 
-     0.25, 
-     0.31, 
-     0.42499999999999999, 
-     0.47999999999999998, 
-     0.68000000000000005, 
+     0.055,
+     0.25,
+     0.31,
+     0.425,
+     0.48,
+     0.68,
      0.88
-    ], 
+    ],
     "diff_resist": [
-     20.5, 
-     18.600000000000001, 
-     18.0, 
-     15.100000000000000, 
-     13.800000000000001, 
-     12.699999999999999, 
-     7.0499999999999998
-    ], 
-    "porosity": 0.25, 
+     20.5,
+     18.6,
+     18.0,
+     15.1,
+     13.8,
+     12.7,
+     7.05
+    ],
+    "porosity": 0.25,
     "sorption_w": [
-     8.4920000000000009, 
-     13.124000000000001, 
-     17.177000000000000, 
-     21.809000000000001, 
-     26.440999999999999, 
-     31.652000000000001, 
-     40.143999999999998, 
-     46.320000000000000, 
-     54.426000000000002, 
-     75.656000000000006
-    ], 
-    "identifier": "DB Rammed Earth", 
+     8.492,
+     13.124,
+     17.177,
+     21.809,
+     26.441,
+     31.652,
+     40.144,
+     46.32,
+     54.426,
+     75.656
+    ],
+    "identifier": "DB Rammed Earth",
     "redist_coeff": [
-     0.0, 
-     4.4099999999999998e-10, 
-     6.6399999999999998e-10, 
-     5.4399999999999998e-10, 
-     6.0399999999999998e-10, 
-     6.7500000000000005e-10, 
-     7.4200000000000002e-10, 
-     8.3400000000000002e-10, 
-     9.4200000000000006e-10
-    ], 
+     0.0,
+     4.41e-10,
+     6.64e-10,
+     5.44e-10,
+     6.04e-10,
+     6.75e-10,
+     7.42e-10,
+     8.34e-10,
+     9.42e-10
+    ],
     "conductivity": [
-     1.3400000000000001, 
-     1.3899999999999999, 
-     1.4399999999999999, 
-     1.5500000000000000, 
-     1.5700000000000001, 
-     1.6100000000000001, 
-     1.8600000000000001
-    ], 
+     1.34,
+     1.39,
+     1.44,
+     1.55,
+     1.57,
+     1.61,
+     1.86
+    ],
     "sorption_rh": [
-     0.089999999999999997, 
-     0.2293, 
-     0.35420000000000001, 
-     0.48509999999999998, 
-     0.58960000000000001, 
-     0.68079999999999996, 
-     0.7863, 
-     0.84199999999999997, 
-     0.89539999999999997, 
-     0.98360000000000003
-    ], 
+     0.09,
+     0.2293,
+     0.3542,
+     0.4851,
+     0.5896,
+     0.6808,
+     0.7863,
+     0.842,
+     0.8954,
+     0.9836
+    ],
     "redist_w": [
-     0.0, 
-     51.460914000000002, 
-     55.788884000000003, 
-     60.427518999999997, 
-     64.906402000000000, 
-     69.578136000000001, 
-     73.607478999999998, 
-     78.499960999999999, 
-     84.139303999999996
-    ], 
+     0.0,
+     51.460914,
+     55.788884,
+     60.427519,
+     64.906402,
+     69.578136,
+     73.607479,
+     78.499961,
+     84.139304
+    ],
     "suction_coeff": [
-     0.0, 
-     4.4100000000000003e-09, 
-     6.6400000000000002e-09, 
-     5.4400000000000002e-09, 
-     6.0399999999999998e-09, 
-     6.7500000000000001e-09, 
-     7.4199999999999996e-09, 
-     8.3400000000000006e-09, 
-     9.4199999999999993e-09
-    ]
+     0.0,
+     4.41e-09,
+     6.64e-09,
+     5.44e-09,
+     6.04e-09,
+     6.75e-09,
+     7.42e-09,
+     8.34e-09,
+     9.42e-09
+    ],
+    "info": "Source: Losini, A. E. et al. Extended hygrothermal characterization of unstabilized rammed earth for modern construction. Construction and Building Materials 409, 133904 (2023).",
+    "metadata": {
+     "public": true,
+     "category": "earth",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "Losini et al. (2023), Construction and Building Materials 409, 133904"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 1.5505030624594602,
+     "conductivity_dry": 1.34,
+     "density": 1930.0,
+     "specific_heat": 773.0,
+     "porosity": 0.25,
+     "diff_resist": 13.47,
+     "a_value": 0.1742283525463392,
+     "hygric_capacity": 42.856809511482,
+     "w_ref": 24.07355001404084,
+     "gab": {
+      "m0": 14.623984923903594,
+      "c": 12.997135846524541,
+      "k": 0.8251844682506115,
+      "r2": 0.9997359542055163,
+      "at_bound": []
+     },
+     "thermal_effusivity": 1520.9142033174141,
+     "thermal_diffusivity": 1.0392877909627788e-06,
+     "thermal_depth_1e": 0.16906349688323632,
+     "thermal_depth_1pct": 0.7785661753855705,
+     "moisture_effusivity": 4.701926906177863e-07,
+     "moisture_diffusivity": 9.5073898593273e-10,
+     "moisture_depth_1e": 0.005113433194048469,
+     "moisture_depth_1pct": 0.023548230093273868,
+     "mbv_ideal": 2.206254939880035,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "interpolated at 54% RH",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "extrapolated suction coefficients",
+      "sorption_points": 9
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 1930.0, 
-  "identifier": "DB Rammed Earth", 
-  "display_name": "DB Rammed Earth", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 1.3400000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 1930.0,
+  "identifier": "DB Rammed Earth",
+  "display_name": "DB Rammed Earth",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 1.5505030624594602,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.64000000000000001, 
-  "specific_heat": 773.0, 
-  "thickness": 0.40000000000000002
- }, 
+  },
+  "thermal_absorptance": 0.64,
+  "specific_heat": 773.0,
+  "thickness": 0.4
+ },
  "DB Vapor Barrier (Sd = 1500)": {
   "user_data": {
-   "info": "Source: Ubakus, Sisalex 518", 
+   "info": "Source: Ubakus, Sisalex 518",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     5357142.8571428573
-    ], 
-    "porosity": 0.001, 
+     5357142.857142857
+    ],
+    "porosity": 0.001,
     "sorption_w": [
      0.0
-    ], 
-    "identifier": "DB Vapor Barrier (Sd = 1500)", 
+    ],
+    "identifier": "DB Vapor Barrier (Sd = 1500)",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
-     0.23000000000000001
-    ], 
+     0.23
+    ],
     "sorption_rh": [
      0.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: Ubakus, Sisalex 518",
+    "metadata": {
+     "public": true,
+     "category": "membrane",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "Ubakus, Sisalex 518"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.23,
+     "conductivity_dry": 0.23,
+     "density": 175.0,
+     "specific_heat": 1500.0,
+     "porosity": 0.001,
+     "diff_resist": 5357142.857142857,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 245.71324750611228,
+     "thermal_diffusivity": 8.761904761904763e-07,
+     "thermal_depth_1e": 0.15523198072861993,
+     "thermal_depth_1pct": 0.7148696895633185,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 0
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 175.0, 
-  "identifier": "DB Vapor Barrier (Sd = 1500)", 
-  "display_name": "DB Vapor Barrier (Sd = 1500)", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.23000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 175.0,
+  "identifier": "DB Vapor Barrier (Sd = 1500)",
+  "display_name": "DB Vapor Barrier (Sd = 1500)",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.23,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1500.0, 
-  "thickness": 0.00027999999999999998
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1500.0,
+  "thickness": 0.00028
+ },
  "DB PE Vapor Barrier (Sd = 50)": {
-  "thickness": 0.001, 
+  "thickness": 0.001,
   "user_data": {
    "hygro_material": {
-    "porosity": 0.001, 
+    "porosity": 0.001,
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity_w": [
      0
-    ], 
+    ],
     "suction_w": [
      0
-    ], 
+    ],
     "conductivity": [
-     2.2999999999999998
-    ], 
+     2.3
+    ],
     "sorption_w": [
      0.0
-    ], 
+    ],
     "sorption_rh": [
      0.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ], 
-    "initial_w": 0, 
-    "identifier": "DB PE Vapor Barrier (Sd = 50)", 
+    ],
+    "initial_w": 0,
+    "identifier": "DB PE Vapor Barrier (Sd = 50)",
     "diff_resist": [
      50000.0
-    ], 
-    "type": "HygroMaterial"
-   }, 
+    ],
+    "type": "HygroMaterial",
+    "info": "Source: TUM",
+    "metadata": {
+     "public": true,
+     "category": "membrane",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "TUM"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 2.3,
+     "conductivity_dry": 2.3,
+     "density": 130.0,
+     "specific_heat": 2300.0,
+     "porosity": 0.001,
+     "diff_resist": 50000.0,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 829.2767933567176,
+     "thermal_diffusivity": 7.692307692307692e-06,
+     "thermal_depth_1e": 0.45994961401540424,
+     "thermal_depth_1pct": 2.1181462495204704,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 0
+     }
+    }
+   },
    "info": "Source: TUM"
-  }, 
-  "roughness": "Rough", 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 2300.0, 
-  "display_name": "DB PE Vapor Barrier (Sd = 50)", 
-  "density": 130.0, 
+  },
+  "roughness": "Rough",
+  "thermal_absorptance": 0.9,
+  "specific_heat": 2300.0,
+  "display_name": "DB PE Vapor Barrier (Sd = 50)",
+  "density": 130.0,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "row_heights": [], 
-     "steel_stud_spacing_mm": null, 
-     "cells": [], 
+     "row_heights": [],
+     "steel_stud_spacing_mm": null,
+     "cells": [],
      "column_widths": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "conductivity": 2.2999999999999998, 
-  "solar_absorptance": 0.69999999999999996, 
-  "identifier": "DB PE Vapor Barrier (Sd = 50)", 
-  "visible_absorptance": 0.69999999999999996, 
+  },
+  "conductivity": 2.3,
+  "solar_absorptance": 0.7,
+  "identifier": "DB PE Vapor Barrier (Sd = 50)",
+  "visible_absorptance": 0.7,
   "type": "EnergyMaterial"
- }, 
+ },
  "DB Lime Plaster": {
   "user_data": {
-   "info": "Source: MASEA, Kalkputz", 
+   "info": "Source: MASEA, Kalkputz | Manufacturer/origin: WUFI",
    "hygro_material": {
     "conductivity_w": [
      0.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.018749999999999999, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.01875,
     "suction_w": [
-     0.0, 
-     2.5000000000000004, 
-     10.000000000000002, 
-     22.5, 
-     40.000000000000007, 
-     62.5, 
-     90.0, 
-     122.49999999999999, 
-     160.00000000000003, 
-     202.5, 
+     0.0,
+     2.5000000000000004,
+     10.000000000000002,
+     22.5,
+     40.00000000000001,
+     62.5,
+     90.0,
+     122.49999999999999,
+     160.00000000000003,
+     202.5,
      250.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
      7.0
-    ], 
-    "porosity": 0.29999999999999999, 
+    ],
+    "porosity": 0.3,
     "sorption_w": [
-     0.0, 
-     20.0, 
-     30.0, 
-     50.0, 
-     70.0, 
-     180.0, 
+     0.0,
+     20.0,
+     30.0,
+     50.0,
+     70.0,
+     180.0,
      250.0
-    ], 
-    "identifier": "DB Lime Plaster", 
+    ],
+    "identifier": "DB Lime Plaster",
     "redist_coeff": [
-     0.0, 
-     1.6287093439611617e-11, 
-     2.0037502426057393e-11, 
-     2.8303724477275578e-11, 
-     4.5903266150110653e-11, 
-     8.5475881428933051e-11, 
-     1.8274419406184673e-10, 
-     4.4858380245329056e-10, 
-     1.2642809320760609e-09, 
-     4.0911329019689126e-09, 
+     0.0,
+     1.6287093439611617e-11,
+     2.0037502426057393e-11,
+     2.8303724477275578e-11,
+     4.590326615011065e-11,
+     8.547588142893305e-11,
+     1.8274419406184673e-10,
+     4.4858380245329056e-10,
+     1.264280932076061e-09,
+     4.0911329019689126e-09,
      1.5199999999999997e-08
-    ], 
+    ],
     "conductivity": [
-     0.69999999999999996
-    ], 
+     0.7
+    ],
     "sorption_rh": [
-     0.0, 
-     0.5, 
-     0.80000000000000004, 
-     0.90000000000000002, 
-     0.93000000000000005, 
-     0.98999999999999999, 
+     0.0,
+     0.5,
+     0.8,
+     0.9,
+     0.93,
+     0.99,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     2.5000000000000004, 
-     10.000000000000002, 
-     22.5, 
-     40.000000000000007, 
-     62.5, 
-     90.0, 
-     122.49999999999999, 
-     160.00000000000003, 
-     202.5, 
+     0.0,
+     2.5000000000000004,
+     10.000000000000002,
+     22.5,
+     40.00000000000001,
+     62.5,
+     90.0,
+     122.49999999999999,
+     160.00000000000003,
+     202.5,
      250.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     1.6287093439611615e-10, 
-     2.0037502426057392e-10, 
-     2.8303724477275577e-10, 
-     4.5903266150110655e-10, 
-     8.5475881428933051e-10, 
-     1.8274419406184672e-09, 
-     4.4858380245329057e-09, 
-     1.2642809320760609e-08, 
-     4.0911329019689126e-08, 
+     0.0,
+     1.6287093439611615e-10,
+     2.0037502426057392e-10,
+     2.8303724477275577e-10,
+     4.5903266150110655e-10,
+     8.547588142893305e-10,
+     1.8274419406184672e-09,
+     4.485838024532906e-09,
+     1.2642809320760609e-08,
+     4.0911329019689126e-08,
      1.5199999999999998e-07
-    ]
+    ],
+    "info": "Source: MASEA, Kalkputz | Manufacturer/origin: WUFI",
+    "metadata": {
+     "public": true,
+     "category": "plaster and mortar",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Kalkputz, data from Fraunhofer IBP",
+      "Manufacturer/origin: WUFI"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.7,
+     "conductivity_dry": 0.7,
+     "density": 1600.0,
+     "specific_heat": 850.0,
+     "porosity": 0.3,
+     "diff_resist": 7.0,
+     "a_value": 0.05,
+     "hygric_capacity": 32.16192451382529,
+     "w_ref": 18.064845543055284,
+     "gab": {
+      "m0": 9.405962982278906,
+      "c": 99.99999999999999,
+      "k": 0.8977729729856199,
+      "r2": 0.9535169349490921,
+      "at_bound": [
+       "c"
+      ]
+     },
+     "thermal_effusivity": 975.7048734120374,
+     "thermal_diffusivity": 5.147058823529411e-07,
+     "thermal_depth_1e": 0.11897658542630432,
+     "thermal_depth_1pct": 0.547907424035882,
+     "moisture_effusivity": 5.650303123238449e-07,
+     "moisture_diffusivity": 2.437859469428579e-09,
+     "moisture_depth_1e": 0.00818815902075947,
+     "moisture_depth_1pct": 0.037707865800530954,
+     "mbv_ideal": 2.651255416387977,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "MASEA",
+      "sorption_points": 3
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 1600.0, 
-  "identifier": "DB Lime Plaster", 
-  "display_name": "DB Lime Plaster", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.69999999999999996, 
+  },
+  "type": "EnergyMaterial",
+  "density": 1600.0,
+  "identifier": "DB Lime Plaster",
+  "display_name": "DB Lime Plaster",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.7,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.64000000000000001, 
-  "specific_heat": 850.0, 
-  "thickness": 0.029999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.64,
+  "specific_heat": 850.0,
+  "thickness": 0.03
+ },
  "DB Wood Fiber": {
   "user_data": {
-   "info": "Source: MASEA, Holzfaserdämmplatte 1", 
+   "info": "Source: MASEA, Holzfaserd\u00e4mmplatte 1 | Beuth Verlag, DIN EN 12524, 2004 | Herstellerangabe, Hersteller, 2006 | Manufacturer/origin: Pavatex, Diffutherm, 2003",
    "hygro_material": {
     "conductivity_w": [
      0.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.10297619047619049, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.10297619047619049,
     "suction_w": [
-     0.0, 
-     5.2600000000000007, 
-     21.040000000000003, 
-     47.339999999999996, 
-     84.160000000000011, 
-     131.5, 
-     189.35999999999999, 
-     257.73999999999995, 
-     336.64000000000004, 
-     426.06000000000000, 
+     0.0,
+     5.260000000000001,
+     21.040000000000003,
+     47.339999999999996,
+     84.16000000000001,
+     131.5,
+     189.35999999999999,
+     257.73999999999995,
+     336.64000000000004,
+     426.06,
      526.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     3.2999999999999998
-    ], 
-    "porosity": 0.88, 
+     3.3
+    ],
+    "porosity": 0.88,
     "sorption_w": [
-     0.0, 
-     12.5, 
-     17.300000000000001, 
-     25.0, 
+     0.0,
+     12.6,
+     17.3,
+     28.5,
      526.0
-    ], 
-    "identifier": "DB Wood Fiber", 
+    ],
+    "identifier": "DB Wood Fiber",
     "redist_coeff": [
-     0.0, 
-     1.6351951821315684e-14, 
-     2.011729566759334e-14, 
-     2.8416435426752253e-14, 
-     4.6086061906054843e-14, 
-     8.5816263054713289e-14, 
-     1.8347191707372803e-13, 
-     4.5037015061870466e-13, 
-     1.2693155452547596e-12, 
-     4.1074245908661252e-12, 
+     0.0,
+     1.6351951821315684e-14,
+     2.011729566759334e-14,
+     2.8416435426752253e-14,
+     4.6086061906054843e-14,
+     8.581626305471329e-14,
+     1.8347191707372803e-13,
+     4.5037015061870466e-13,
+     1.2693155452547596e-12,
+     4.107424590866125e-12,
      1.5260529363668056e-11
-    ], 
+    ],
     "conductivity": [
-     0.040000000000000001
-    ], 
+     0.044
+    ],
     "sorption_rh": [
-     0.0, 
-     0.65000000000000002, 
-     0.80000000000000004, 
-     0.93000000000000005, 
+     0.0,
+     0.65,
+     0.8,
+     0.93,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     5.2600000000000007, 
-     21.040000000000003, 
-     47.339999999999996, 
-     84.160000000000011, 
-     131.5, 
-     189.35999999999999, 
-     257.73999999999995, 
-     336.64000000000004, 
-     426.06000000000000, 
+     0.0,
+     5.260000000000001,
+     21.040000000000003,
+     47.339999999999996,
+     84.16000000000001,
+     131.5,
+     189.35999999999999,
+     257.73999999999995,
+     336.64000000000004,
+     426.06,
      526.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     1.6351951821315685e-13, 
-     2.011729566759334e-13, 
-     2.8416435426752253e-13, 
-     4.6086061906054843e-13, 
-     8.5816263054713292e-13, 
-     1.8347191707372802e-12, 
-     4.5037015061870468e-12, 
-     1.2693155452547596e-11, 
-     4.1074245908661252e-11, 
+     0.0,
+     1.6351951821315685e-13,
+     2.011729566759334e-13,
+     2.8416435426752253e-13,
+     4.608606190605484e-13,
+     8.581626305471329e-13,
+     1.8347191707372802e-12,
+     4.503701506187047e-12,
+     1.2693155452547596e-11,
+     4.107424590866125e-11,
      1.5260529363668055e-10
-    ]
+    ],
+    "info": "Source: MASEA, Holzfaserd\u00e4mmplatte 1 | Beuth Verlag, DIN EN 12524, 2004 | Herstellerangabe, Hersteller, 2006 | Manufacturer/origin: Pavatex, Diffutherm, 2003",
+    "metadata": {
+     "public": true,
+     "category": "insulation",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Holzfaserd\u00e4mmplatte 1, data from Fraunhofer IBP",
+      "Beuth Verlag, DIN EN 12524, 2004",
+      "Herstellerangabe, Hersteller, 2006",
+      "Manufacturer/origin: Pavatex, Diffutherm, 2003"
+     ],
+     "notes": "Corrected values: hygro.sorption_w: Differs from the source at 65% and 93% RH; conductivity: Rounded value; hygro.conductivity: Rounded value"
+    },
+    "scalars": {
+     "conductivity": 0.044,
+     "conductivity_dry": 0.044,
+     "density": 168.0,
+     "specific_heat": 1700.0,
+     "porosity": 0.88,
+     "diff_resist": 3.3,
+     "a_value": 0.0033333333333333335,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 112.09995539695812,
+     "thermal_diffusivity": 1.5406162464985994e-07,
+     "thermal_depth_1e": 0.06509223318596083,
+     "thermal_depth_1pct": 0.29976081160737145,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "MASEA",
+      "sorption_points": 2
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 168.0, 
-  "identifier": "DB Wood Fiber", 
-  "display_name": "DB Wood Fiber", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.040000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 168.0,
+  "identifier": "DB Wood Fiber",
+  "display_name": "DB Wood Fiber",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.044,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.64000000000000001, 
-  "specific_heat": 1700.0, 
+  },
+  "thermal_absorptance": 0.64,
+  "specific_heat": 1700.0,
   "thickness": 0.37
- }, 
+ },
  "DB Spruce": {
   "user_data": {
-   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf", 
+   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
+     0.0,
      730.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.050000000000000003, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.18205555555555555,
     "suction_w": [
-     0.0, 
-     20.0, 
+     0.0,
+     20.0,
      600.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
      130.0
-    ], 
-    "porosity": 0.72999999999999998, 
+    ],
+    "porosity": 0.73,
     "sorption_w": [
-     25.934999999999999, 
-     44.362499999999997, 
-     61.993749999999999, 
-     61.993749999999999, 
-     87.132499999999993, 
-     119.66500000000001, 
-     120.12000000000000
-    ], 
-    "identifier": "DB Spruce", 
+     25.935,
+     44.3625,
+     61.99375,
+     61.99375,
+     87.1325,
+     119.665,
+     120.12
+    ],
+    "identifier": "DB Spruce",
     "redist_coeff": [
-     0.0, 
-     3.2e-13, 
-     9.1999999999999996e-12
-    ], 
+     0.0,
+     3.2e-13,
+     9.2e-12
+    ],
     "conductivity": [
-     0.089999999999999997, 
-     0.27800000000000002
-    ], 
+     0.09,
+     0.278
+    ],
     "sorption_rh": [
-     0.20499999999999999, 
-     0.44650000000000001, 
-     0.65149999999999997, 
-     0.65449999999999997, 
-     0.82999999999999996, 
-     0.95250000000000001, 
-     0.95599999999999996
-    ], 
+     0.205,
+     0.4465,
+     0.6515,
+     0.6545,
+     0.83,
+     0.9525,
+     0.956
+    ],
     "redist_w": [
-     0.0, 
-     20.0, 
+     0.0,
+     20.0,
      600.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     3.2e-13, 
-     9.1999999999999996e-12
-    ]
+     0.0,
+     3.2e-13,
+     9.2e-12
+    ],
+    "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
+    "metadata": {
+     "public": true,
+     "category": "wood",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [],
+     "sources": [
+      "EnergyPlus Reference DataSets, MoistureMaterials.idf"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.09,
+     "conductivity_dry": 0.09,
+     "density": 455.0,
+     "specific_heat": 1500.0,
+     "porosity": 0.73,
+     "diff_resist": 130.0,
+     "a_value": 0.0009335839262585989,
+     "hygric_capacity": 85.88414362293376,
+     "w_ref": 51.35321707245149,
+     "gab": {
+      "m0": 36.125403519135716,
+      "c": 8.913547528351607,
+      "k": 0.7378331152699539,
+      "r2": 0.999786158252917,
+      "at_bound": []
+     },
+     "thermal_effusivity": 247.84067462787456,
+     "thermal_diffusivity": 1.3186813186813187e-07,
+     "thermal_depth_1e": 0.060221540631180334,
+     "thermal_depth_1pct": 0.27733044346898217,
+     "moisture_effusivity": 2.1425677895417878e-07,
+     "moisture_diffusivity": 4.915779493209612e-11,
+     "moisture_depth_1e": 0.0011627280018533027,
+     "moisture_depth_1pct": 0.005354560328548336,
+     "mbv_ideal": 1.0053433122266415,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "suction coefficient at free saturation",
+      "sorption_points": 5
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 455.0, 
-  "identifier": "DB Spruce", 
-  "display_name": "DB Spruce", 
-  "roughness": "Rough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.089999999999999997, 
+  },
+  "type": "EnergyMaterial",
+  "density": 455.0,
+  "identifier": "DB Spruce",
+  "display_name": "DB Spruce",
+  "roughness": "Rough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.09,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1500.0, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1500.0,
   "thickness": 0.012
- }, 
+ },
  "DB Cement Stabilized Rammed Earth (6% 613)": {
   "user_data": {
-   "info": "Mix 613 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935–1942 (2009).\r\n", 
+   "info": "Mix 613 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935\u20131942 (2009).",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
-     54.600000000000001, 
-     109.20000000000000, 
-     163.80000000000001, 
-     218.40000000000001, 
+     0.0,
+     54.6,
+     109.2,
+     163.8,
+     218.4,
      273.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.0094480198019801977, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.010866903922151873,
     "suction_w": [
-     0.0, 
-     1.9921500000000005, 
-     7.9686000000000021, 
-     17.929349999999999, 
-     31.874400000000009, 
-     49.803750000000001, 
-     71.717399999999998, 
-     97.615349999999992, 
-     127.49760000000003, 
-     161.36415000000002, 
-     199.21500000000000
-    ], 
+     0.0,
+     1.9921500000000005,
+     7.968600000000002,
+     17.92935,
+     31.87440000000001,
+     49.80375,
+     71.7174,
+     97.61534999999999,
+     127.49760000000003,
+     161.36415000000002,
+     199.215
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     11.683000000000000
-    ], 
-    "porosity": 0.27300000000000002, 
+     11.683
+    ],
+    "porosity": 0.273,
     "sorption_w": [
-     0.0, 
-     7.2560000000000002, 
-     12.008500000000000, 
-     13.411000000000000, 
-     19.085000000000001, 
-     30.599000000000000, 
-     199.21500000000000
-    ], 
-    "identifier": "DB Cement Stabilized Rammed Earth (6% 613)", 
+     0.0,
+     7.256,
+     12.0085,
+     13.411,
+     19.085,
+     30.599,
+     199.215
+    ],
+    "identifier": "DB Cement Stabilized Rammed Earth (6% 613)",
     "redist_coeff": [
-     0.0, 
-     7.6635499321194671e-10, 
-     9.4282261550479299e-10, 
-     1.3317723423199429e-09, 
-     2.1598818321578378e-09, 
-     4.0218881763729352e-09, 
-     8.5986444493026005e-09, 
-     2.1107169192508691e-08, 
-     5.9488085379477471e-08, 
-     1.9249967091687061e-07, 
-     7.1520409335229813e-07
-    ], 
+     0.0,
+     7.663549932119467e-10,
+     9.42822615504793e-10,
+     1.331772342319943e-09,
+     2.159881832157838e-09,
+     4.021888176372935e-09,
+     8.5986444493026e-09,
+     2.110716919250869e-08,
+     5.948808537947747e-08,
+     1.924996709168706e-07,
+     7.152040933522981e-07
+    ],
     "conductivity": [
-     0.83299999999999996, 
-     0.94012990316831679, 
-     1.0472598063366336, 
-     1.1543897095049505, 
-     1.2615196126732673, 
-     1.3686495158415839
-    ], 
+     0.833,
+     0.9401299031683168,
+     1.0472598063366336,
+     1.1543897095049505,
+     1.2615196126732673,
+     1.368649515841584
+    ],
     "sorption_rh": [
-     0.0, 
-     0.32900000000000001, 
-     0.43159999999999998, 
-     0.58199999999999996, 
-     0.75360000000000005, 
-     0.93999999999999995, 
+     0.0,
+     0.329,
+     0.4316,
+     0.582,
+     0.7536,
+     0.94,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     1.9921500000000005, 
-     7.9686000000000021, 
-     17.929349999999999, 
-     31.874400000000009, 
-     49.803750000000001, 
-     71.717399999999998, 
-     97.615349999999992, 
-     127.49760000000003, 
-     161.36415000000002, 
-     199.21500000000000
-    ], 
+     0.0,
+     1.9921500000000005,
+     7.968600000000002,
+     17.92935,
+     31.87440000000001,
+     49.80375,
+     71.7174,
+     97.61534999999999,
+     127.49760000000003,
+     161.36415000000002,
+     199.215
+    ],
     "suction_coeff": [
-     0.0, 
-     7.6635499321194667e-09, 
-     9.4282261550479295e-09, 
-     1.3317723423199428e-08, 
-     2.1598818321578376e-08, 
-     4.0218881763729351e-08, 
-     8.5986444493026005e-08, 
-     2.1107169192508692e-07, 
-     5.9488085379477473e-07, 
-     1.9249967091687061e-06, 
+     0.0,
+     7.663549932119467e-09,
+     9.42822615504793e-09,
+     1.3317723423199428e-08,
+     2.1598818321578376e-08,
+     4.021888176372935e-08,
+     8.5986444493026e-08,
+     2.1107169192508692e-07,
+     5.948808537947747e-07,
+     1.924996709168706e-06,
      7.1520409335229815e-06
-    ]
+    ],
+    "info": "Mix 613 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935\u20131942 (2009).",
+    "metadata": {
+     "public": true,
+     "category": "earth",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "Hall & Allinson (2009), Building and Environment 44, 1935-1942"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.8588561784563431,
+     "conductivity_dry": 0.833,
+     "density": 2020.0,
+     "specific_heat": 855.44,
+     "porosity": 0.273,
+     "diff_resist": 11.683,
+     "a_value": 0.273303525,
+     "hygric_capacity": 24.94269432859793,
+     "w_ref": 13.177901799260246,
+     "gab": {
+      "m0": 18.872826231489114,
+      "c": 2.928823746126943,
+      "k": 0.49036698541554985,
+      "r2": 0.9493477208122694,
+      "at_bound": []
+     },
+     "thermal_effusivity": 1218.2339090598991,
+     "thermal_diffusivity": 4.970264728893747e-07,
+     "thermal_depth_1e": 0.11691539341489901,
+     "thermal_depth_1pct": 0.5384152840373614,
+     "moisture_effusivity": 3.851627216893354e-07,
+     "moisture_diffusivity": 1.8834365503871904e-09,
+     "moisture_depth_1e": 0.007197098259199684,
+     "moisture_depth_1pct": 0.03314386232889318,
+     "mbv_ideal": 1.8072742820995924,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "interpolated at 54% RH",
+      "diff_resist": "single value",
+      "a_value": "suction coefficient at free saturation",
+      "sorption_points": 4
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 2020.0, 
-  "identifier": "DB Cement Stabilized Rammed Earth (6% 613)", 
-  "display_name": "DB Cement Stabilized Rammed Earth (6%, 613)", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.83299999999999996, 
+  },
+  "type": "EnergyMaterial",
+  "density": 2020.0,
+  "identifier": "DB Cement Stabilized Rammed Earth (6% 613)",
+  "display_name": "DB Cement Stabilized Rammed Earth (6%, 613)",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.8588561784563431,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 855.44000000000005, 
-  "thickness": 0.29999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 855.44,
+  "thickness": 0.3
+ },
  "DB Vapor Barrier Sisalex 518 (Sd = 1500)": {
-  "thickness": 0.00027999999999999998, 
+  "thickness": 0.00028,
   "user_data": {
    "hygro_material": {
-    "porosity": 0.001, 
+    "porosity": 0.001,
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity_w": [
      0
-    ], 
+    ],
     "suction_w": [
      0
-    ], 
+    ],
     "conductivity": [
-     0.23000000000000001
-    ], 
+     0.23
+    ],
     "sorption_w": [
      0.0
-    ], 
+    ],
     "sorption_rh": [
      0.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ], 
-    "initial_w": 0, 
-    "identifier": "DB Vapor Barrier Sisalex 518 (Sd = 1500)", 
+    ],
+    "initial_w": 0,
+    "identifier": "DB Vapor Barrier Sisalex 518 (Sd = 1500)",
     "diff_resist": [
-     5357142.8571428573
-    ], 
-    "type": "HygroMaterial"
-   }, 
+     5357142.857142857
+    ],
+    "type": "HygroMaterial",
+    "info": "Source: Ubakus, Sisalex 518",
+    "metadata": {
+     "public": true,
+     "category": "membrane",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "Ubakus, Sisalex 518"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.23,
+     "conductivity_dry": 0.23,
+     "density": 175.0,
+     "specific_heat": 1500.0,
+     "porosity": 0.001,
+     "diff_resist": 5357142.857142857,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 245.71324750611228,
+     "thermal_diffusivity": 8.761904761904763e-07,
+     "thermal_depth_1e": 0.15523198072861993,
+     "thermal_depth_1pct": 0.7148696895633185,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 0
+     }
+    }
+   },
    "info": "Source: Ubakus, Sisalex 518"
-  }, 
-  "roughness": "MediumRough", 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1500.0, 
-  "display_name": "DB Vapor Barrier Sisalex 518 (Sd = 1500)", 
-  "density": 175.0, 
+  },
+  "roughness": "MediumRough",
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1500.0,
+  "display_name": "DB Vapor Barrier Sisalex 518 (Sd = 1500)",
+  "density": 175.0,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "row_heights": [], 
-     "steel_stud_spacing_mm": null, 
-     "cells": [], 
+     "row_heights": [],
+     "steel_stud_spacing_mm": null,
+     "cells": [],
      "column_widths": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "conductivity": 0.23000000000000001, 
-  "solar_absorptance": 0.69999999999999996, 
-  "identifier": "DB Vapor Barrier Sisalex 518 (Sd = 1500)", 
-  "visible_absorptance": 0.69999999999999996, 
+  },
+  "conductivity": 0.23,
+  "solar_absorptance": 0.7,
+  "identifier": "DB Vapor Barrier Sisalex 518 (Sd = 1500)",
+  "visible_absorptance": 0.7,
   "type": "EnergyMaterial"
- }, 
+ },
  "DB Vapor Retarder (Sd = 50)": {
   "user_data": {
-   "info": "Source: TUM, PE Foil", 
+   "info": "Source: TUM, PE Foil",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
      50000.0
-    ], 
-    "porosity": 0.001, 
+    ],
+    "porosity": 0.001,
     "sorption_w": [
      0.0
-    ], 
-    "identifier": "DB Vapor Retarder (Sd = 50)", 
+    ],
+    "identifier": "DB Vapor Retarder (Sd = 50)",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
-     2.2999999999999998
-    ], 
+     2.3
+    ],
     "sorption_rh": [
      0.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: TUM, PE Foil",
+    "metadata": {
+     "public": true,
+     "category": "membrane",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "TUM, PE Foil"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 2.3,
+     "conductivity_dry": 2.3,
+     "density": 130.0,
+     "specific_heat": 2300.0,
+     "porosity": 0.001,
+     "diff_resist": 50000.0,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 829.2767933567176,
+     "thermal_diffusivity": 7.692307692307692e-06,
+     "thermal_depth_1e": 0.45994961401540424,
+     "thermal_depth_1pct": 2.1181462495204704,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 0
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 130.0, 
-  "identifier": "DB Vapor Retarder (Sd = 50)", 
-  "display_name": "DB Vapor Retarder (Sd = 50)", 
-  "roughness": "Rough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 2.2999999999999998, 
+  },
+  "type": "EnergyMaterial",
+  "density": 130.0,
+  "identifier": "DB Vapor Retarder (Sd = 50)",
+  "display_name": "DB Vapor Retarder (Sd = 50)",
+  "roughness": "Rough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 2.3,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 2300.0, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 2300.0,
   "thickness": 0.001
- }, 
+ },
  "DB Cement Screed": {
   "user_data": {
-   "info": "Source: MASEA, Fliessestrich FE 50", 
+   "info": "Source: MASEA, Fliessestrich FE 50 | Manufacturer/origin: Knauf",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.0073858114674441198, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.008867549793842643,
     "suction_w": [
-     0.0, 
-     1.5200000000000002, 
-     6.0800000000000010, 
-     13.680000000000000, 
-     24.320000000000004, 
-     38.0, 
-     54.719999999999999, 
-     74.479999999999990, 
-     97.280000000000015, 
-     123.12000000000000, 
+     0.0,
+     1.5200000000000002,
+     6.080000000000001,
+     13.68,
+     24.320000000000004,
+     38.0,
+     54.72,
+     74.47999999999999,
+     97.28000000000002,
+     123.12,
      152.0
-    ], 
+    ],
     "diff_rh": [
-     0.0
-    ], 
+     0.0,
+     0.175,
+     0.91
+    ],
     "diff_resist": [
-     83.700000000000003
-    ], 
-    "porosity": 0.26500000000000001, 
+     83.7,
+     83.7,
+     65.2
+    ],
+    "porosity": 0.265,
     "sorption_w": [
-     4.5800000000000001, 
-     5.2999999999999998, 
-     7.0700000000000003, 
-     9.2699999999999996, 
-     15.150000000000000, 
-     29.030000000000001, 
-     36.769999999999996, 
+     4.58,
+     5.3,
+     7.07,
+     9.27,
+     15.15,
+     29.03,
+     36.769999999999996,
      152.0
-    ], 
-    "identifier": "DB Cement Screed", 
+    ],
+    "identifier": "DB Cement Screed",
     "redist_coeff": [
-     0.0, 
-     1.1658255364880505e-10, 
-     1.4342787497568398e-10, 
-     2.0259725834861192e-10, 
-     3.2857427928701475e-10, 
-     6.1183393889862248e-10, 
-     1.3080777664360796e-09, 
-     3.2109501556800057e-09, 
-     9.0496871119094763e-09, 
-     2.928421346611712e-08, 
+     0.0,
+     1.1658255364880505e-10,
+     1.4342787497568398e-10,
+     2.0259725834861192e-10,
+     3.2857427928701475e-10,
+     6.118339388986225e-10,
+     1.3080777664360796e-09,
+     3.2109501556800057e-09,
+     9.049687111909476e-09,
+     2.928421346611712e-08,
      1.0880116959064326e-07
-    ], 
+    ],
     "conductivity": [
-     0.96999999999999997
-    ], 
+     0.97
+    ],
     "sorption_rh": [
-     0.065699999999999995, 
-     0.22800000000000001, 
-     0.33000000000000002, 
-     0.58199999999999996, 
-     0.754, 
-     0.95999999999999996, 
-     0.97399999999999998, 
+     0.0657,
+     0.228,
+     0.33,
+     0.582,
+     0.754,
+     0.96,
+     0.974,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     1.5200000000000002, 
-     6.0800000000000010, 
-     13.680000000000000, 
-     24.320000000000004, 
-     38.0, 
-     54.719999999999999, 
-     74.479999999999990, 
-     97.280000000000015, 
-     123.12000000000000, 
+     0.0,
+     1.5200000000000002,
+     6.080000000000001,
+     13.68,
+     24.320000000000004,
+     38.0,
+     54.72,
+     74.47999999999999,
+     97.28000000000002,
+     123.12,
      152.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     1.1658255364880505e-09, 
-     1.4342787497568397e-09, 
-     2.0259725834861193e-09, 
-     3.2857427928701472e-09, 
-     6.1183393889862246e-09, 
-     1.3080777664360796e-08, 
-     3.2109501556800057e-08, 
-     9.0496871119094766e-08, 
-     2.9284213466117119e-07, 
+     0.0,
+     1.1658255364880505e-09,
+     1.4342787497568397e-09,
+     2.0259725834861193e-09,
+     3.2857427928701472e-09,
+     6.1183393889862246e-09,
+     1.3080777664360796e-08,
+     3.210950155680006e-08,
+     9.049687111909477e-08,
+     2.928421346611712e-07,
      1.0880116959064326e-06
-    ]
+    ],
+    "info": "Source: MASEA, Fliessestrich FE 50 | Manufacturer/origin: Knauf",
+    "metadata": {
+     "public": true,
+     "category": "cementitious",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Fliessestrich FE 50, data from TU Dresden (TUD)",
+      "Manufacturer/origin: Knauf"
+     ],
+     "notes": "Corrected values: hygro.diff_rh: Wet-cup value is missing; hygro.diff_resist: Wet-cup value is missing"
+    },
+    "scalars": {
+     "conductivity": 0.97,
+     "conductivity_dry": 0.97,
+     "density": 2058.0,
+     "specific_heat": 699.0,
+     "porosity": 0.265,
+     "diff_resist": 74.51292517006803,
+     "a_value": 0.0814,
+     "hygric_capacity": 16.938422081748392,
+     "w_ref": 9.076609626960686,
+     "gab": {
+      "m0": 4.612370670807577,
+      "c": 99.99999999999999,
+      "k": 0.9202457347782377,
+      "r2": 0.9872147100638218,
+      "at_bound": [
+       "c"
+      ]
+     },
+     "thermal_effusivity": 1181.2644665780817,
+     "thermal_diffusivity": 6.742938336176489e-07,
+     "thermal_depth_1e": 0.1361778674845298,
+     "thermal_depth_1pct": 0.6271222553311938,
+     "moisture_effusivity": 1.2568122986803561e-07,
+     "moisture_diffusivity": 4.3485470338983066e-10,
+     "moisture_depth_1e": 0.003458231169067832,
+     "moisture_depth_1pct": 0.015925743076045926,
+     "mbv_ideal": 0.5897259565694805,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "MASEA",
+      "sorption_points": 5
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 2058.0, 
-  "identifier": "DB Cement Screed", 
-  "display_name": "DB Cement Screed", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.96999999999999997, 
+  },
+  "type": "EnergyMaterial",
+  "density": 2058.0,
+  "identifier": "DB Cement Screed",
+  "display_name": "DB Cement Screed",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.97,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 699.0, 
-  "thickness": 0.059999999999999998
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 699.0,
+  "thickness": 0.06
+ },
  "DB Cellulose Insulation": {
   "user_data": {
-   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf", 
+   "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
+     0.0,
      950.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.001, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.18155000000000002,
     "suction_w": [
      0.0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
      1.5
-    ], 
-    "porosity": 0.94999999999999996, 
+    ],
+    "porosity": 0.95,
     "sorption_w": [
-     2.3650000000000002, 
-     4.6200000000000001, 
-     6.6550000000000002, 
-     11.412500000000000, 
+     2.365,
+     4.62,
+     6.655,
+     11.4125,
      13.0
-    ], 
-    "identifier": "DB Cellulose Insulation", 
+    ],
+    "identifier": "DB Cellulose Insulation",
     "redist_coeff": [
      0.0
-    ], 
+    ],
     "conductivity": [
-     0.040000000000000001, 
-     0.58299999999999996
-    ], 
+     0.04,
+     0.583
+    ],
     "sorption_rh": [
-     0.25, 
-     0.44, 
-     0.66000000000000003, 
-     0.85999999999999999, 
+     0.25,
+     0.44,
+     0.66,
+     0.86,
      1.0
-    ], 
+    ],
     "redist_w": [
      0.0
-    ], 
+    ],
     "suction_coeff": [
      0.0
-    ]
+    ],
+    "info": "Source: EnergyPlus Reference DataSets, MoistureMaterials.idf",
+    "metadata": {
+     "public": true,
+     "category": "insulation",
+     "hygroscopic": true,
+     "capillary_active": false,
+     "estimated": [],
+     "sources": [
+      "EnergyPlus Reference DataSets, MoistureMaterials.idf"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.04,
+     "conductivity_dry": 0.04,
+     "density": 55.0,
+     "specific_heat": 1880.0,
+     "porosity": 0.95,
+     "diff_resist": 1.5,
+     "a_value": 0.0,
+     "hygric_capacity": 11.348082933947621,
+     "w_ref": 5.284814081768183,
+     "gab": {
+      "m0": 3.8207725842956535,
+      "c": 4.61940749848668,
+      "k": 0.8064116189711247,
+      "r2": 0.9949202443813807,
+      "at_bound": []
+     },
+     "thermal_effusivity": 64.31174076325411,
+     "thermal_diffusivity": 3.8684719535783366e-07,
+     "thermal_depth_1e": 0.10314582673588316,
+     "thermal_depth_1pct": 0.47500408609318245,
+     "moisture_effusivity": 7.25045687934089e-07,
+     "moisture_diffusivity": 3.224296525454973e-08,
+     "moisture_depth_1e": 0.029778267200676316,
+     "moisture_depth_1pct": 0.13713398830294163,
+     "mbv_ideal": 3.4020852781474353,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "zero liquid transport in the source",
+      "sorption_points": 4
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 55.0, 
-  "identifier": "DB Cellulose Insulation", 
-  "display_name": "DB Cellulose Insulation", 
-  "roughness": "Rough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.040000000000000001, 
+  },
+  "type": "EnergyMaterial",
+  "density": 55.0,
+  "identifier": "DB Cellulose Insulation",
+  "display_name": "DB Cellulose Insulation",
+  "roughness": "Rough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.04,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1880.0, 
-  "thickness": 0.066000000000000003
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1880.0,
+  "thickness": 0.066
+ },
  "DB Straw-Chitosan Insulation": {
   "user_data": {
-   "info": "Source: C5 mix from Zhou, Y., Trabelsi, A. & El Mankibi, M. Hygrothermal properties of insulation materials from rice straw and natural binders for buildings. Construction and Building Materials 372, 130770 (2023).\r\n", 
+   "info": "Source: C5 mix from Zhou, Y., Trabelsi, A. & El Mankibi, M. Hygrothermal properties of insulation materials from rice straw and natural binders for buildings. Construction and Building Materials 372, 130770 (2023).",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.14991231404958677,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     3.7000000000000002
-    ], 
-    "porosity": 0.94999999999999996, 
+     3.7
+    ],
+    "porosity": 0.95,
     "sorption_w": [
-     0.0, 
-     0.050000000000000003, 
-     0.10000000000000001, 
-     0.11310000000000001, 
-     0.14999999999999999, 
-     0.20000000000000001, 
-     0.22509999999999999, 
-     0.29999999999999999, 
-     0.40000000000000002, 
-     0.43159999999999998, 
-     0.5, 
-     0.58199999999999996, 
-     0.59999999999999998, 
-     0.69999999999999996, 
-     0.75470000000000004, 
-     0.80000000000000004, 
-     0.85109999999999997
-    ], 
-    "identifier": "DB Straw-Chitosan Insulation", 
+     0.0,
+     0.71555,
+     1.44077,
+     1.63309,
+     2.1815,
+     2.94402,
+     3.33717,
+     4.56293,
+     6.36474,
+     6.98596,
+     8.44148,
+     10.4424,
+     10.92847,
+     14.03941,
+     16.12635,
+     18.13939,
+     20.81662
+    ],
+    "identifier": "DB Straw-Chitosan Insulation",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
-     0.042000000000000003
-    ], 
+     0.042
+    ],
     "sorption_rh": [
-     0.0, 
-     0.71555000000000002, 
-     1.4407700000000001, 
-     1.6330899999999999, 
-     2.1815000000000002, 
-     2.9440200000000001, 
-     3.3371700000000000, 
-     4.5629299999999997, 
-     6.3647400000000003, 
-     6.9859600000000004, 
-     8.4414800000000003, 
-     10.442399999999999, 
-     10.928470000000001, 
-     14.039410000000000, 
-     16.126349999999999, 
-     18.139389999999999, 
-     20.816620000000000
-    ], 
+     0.0,
+     0.05,
+     0.1,
+     0.1131,
+     0.15,
+     0.2,
+     0.2251,
+     0.3,
+     0.4,
+     0.4316,
+     0.5,
+     0.582,
+     0.6,
+     0.7,
+     0.7547,
+     0.8,
+     0.8511
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: C5 mix from Zhou, Y., Trabelsi, A. & El Mankibi, M. Hygrothermal properties of insulation materials from rice straw and natural binders for buildings. Construction and Building Materials 372, 130770 (2023).",
+    "metadata": {
+     "public": true,
+     "category": "insulation",
+     "hygroscopic": true,
+     "capillary_active": false,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "Zhou et al. (2023), Construction and Building Materials 372, 130770"
+     ],
+     "notes": "Corrected values: hygro.sorption_rh: RH and moisture content are swapped; hygro.sorption_w: RH and moisture content are swapped"
+    },
+    "scalars": {
+     "conductivity": 0.042,
+     "conductivity_dry": 0.042,
+     "density": 121.0,
+     "specific_heat": 1375.0,
+     "porosity": 0.95,
+     "diff_resist": 3.7,
+     "a_value": null,
+     "hygric_capacity": 24.29847567991572,
+     "w_ref": 9.377370233393085,
+     "gab": {
+      "m0": 9.982502398180294,
+      "c": 1.9227997876964695,
+      "k": 0.7424998904530958,
+      "r2": 0.9999999999998501,
+      "at_bound": []
+     },
+     "thermal_effusivity": 83.59276284463866,
+     "thermal_diffusivity": 2.5244177310293015e-07,
+     "thermal_depth_1e": 0.08332254870301666,
+     "thermal_depth_1pct": 0.383714517107673,
+     "moisture_effusivity": 6.755203021434517e-07,
+     "moisture_diffusivity": 6.104751377149679e-09,
+     "moisture_depth_1e": 0.012957342114258225,
+     "moisture_depth_1pct": 0.059670765594229874,
+     "mbv_ideal": 3.169700493716835,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 16
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 121.0, 
-  "identifier": "DB Straw-Chitosan Insulation", 
-  "display_name": "DB Straw-Chitosan Insulation", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.042000000000000003, 
+  },
+  "type": "EnergyMaterial",
+  "density": 121.0,
+  "identifier": "DB Straw-Chitosan Insulation",
+  "display_name": "DB Straw-Chitosan Insulation",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.042,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1375.0, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1375.0,
   "thickness": 0.5
- }, 
+ },
  "DB Cement Stabilized Rammed Earth (6% 703)": {
   "user_data": {
-   "info": "Mix 703 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935–1942 (2009).\r\n", 
+   "info": "Mix 703 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935\u20131942 (2009).",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
-     60.399999999999999, 
-     120.80000000000000, 
-     181.19999999999999, 
-     241.59999999999999, 
+     0.0,
+     60.4,
+     120.8,
+     181.2,
+     241.6,
      302.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.0074878787878787881, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.009262741145359172,
     "suction_w": [
-     0.0, 
-     2.2649800000000004, 
-     9.0599200000000017, 
-     20.384819999999998, 
-     36.239680000000007, 
-     56.624499999999998, 
-     81.539279999999991, 
-     110.98401999999999, 
-     144.95872000000003, 
-     183.46338000000000, 
-     226.49799999999999
-    ], 
+     0.0,
+     2.2649800000000004,
+     9.059920000000002,
+     20.384819999999998,
+     36.23968000000001,
+     56.6245,
+     81.53927999999999,
+     110.98401999999999,
+     144.95872000000003,
+     183.46338,
+     226.498
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     7.8780000000000001
-    ], 
-    "porosity": 0.30199999999999999, 
+     7.878
+    ],
+    "porosity": 0.302,
     "sorption_w": [
-     0.0, 
-     6.9400000000000004, 
-     8.8309999999999995, 
-     10.935499999999999, 
-     14.826000000000001, 
-     28.943500000000000, 
-     226.49799999999999
-    ], 
-    "identifier": "DB Cement Stabilized Rammed Earth (6% 703)", 
+     0.0,
+     6.94,
+     8.831,
+     10.9355,
+     14.826,
+     28.9435,
+     226.498
+    ],
+    "identifier": "DB Cement Stabilized Rammed Earth (6% 703)",
     "redist_coeff": [
-     0.0, 
-     9.6434210912532443e-10, 
-     1.1863999812362329e-09, 
-     1.6758345164359092e-09, 
-     2.7178853402583785e-09, 
-     5.0609393310197059e-09, 
-     1.0820096426990918e-08, 
-     2.6560187167906346e-08, 
-     7.4856778165216485e-08, 
-     2.4223178592452342e-07, 
-     8.9997642078085032e-07
-    ], 
+     0.0,
+     9.643421091253244e-10,
+     1.1863999812362329e-09,
+     1.6758345164359092e-09,
+     2.7178853402583785e-09,
+     5.060939331019706e-09,
+     1.0820096426990918e-08,
+     2.6560187167906346e-08,
+     7.485677816521648e-08,
+     2.422317859245234e-07,
+     8.999764207808503e-07
+    ],
     "conductivity": [
-     0.86599999999999999, 
-     1.0313991769696971, 
-     1.1967983539393940, 
-     1.3621975309090908, 
-     1.5275967078787880, 
+     0.866,
+     1.031399176969697,
+     1.196798353939394,
+     1.3621975309090908,
+     1.527596707878788,
      1.6929958848484847
-    ], 
+    ],
     "sorption_rh": [
-     0.0, 
-     0.32900000000000001, 
-     0.43159999999999998, 
-     0.58199999999999996, 
-     0.75360000000000005, 
-     0.93999999999999995, 
+     0.0,
+     0.329,
+     0.4316,
+     0.582,
+     0.7536,
+     0.94,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     2.2649800000000004, 
-     9.0599200000000017, 
-     20.384819999999998, 
-     36.239680000000007, 
-     56.624499999999998, 
-     81.539279999999991, 
-     110.98401999999999, 
-     144.95872000000003, 
-     183.46338000000000, 
-     226.49799999999999
-    ], 
+     0.0,
+     2.2649800000000004,
+     9.059920000000002,
+     20.384819999999998,
+     36.23968000000001,
+     56.6245,
+     81.53927999999999,
+     110.98401999999999,
+     144.95872000000003,
+     183.46338,
+     226.498
+    ],
     "suction_coeff": [
-     0.0, 
-     9.6434210912532443e-09, 
-     1.1863999812362328e-08, 
-     1.6758345164359091e-08, 
-     2.7178853402583786e-08, 
-     5.060939331019706e-08, 
-     1.0820096426990919e-07, 
-     2.6560187167906346e-07, 
-     7.485677816521649e-07, 
-     2.422317859245234e-06, 
-     8.9997642078085032e-06
-    ]
+     0.0,
+     9.643421091253244e-09,
+     1.1863999812362328e-08,
+     1.675834516435909e-08,
+     2.7178853402583786e-08,
+     5.060939331019706e-08,
+     1.0820096426990919e-07,
+     2.6560187167906346e-07,
+     7.485677816521649e-07,
+     2.422317859245234e-06,
+     8.999764207808503e-06
+    ],
+    "info": "Mix 703 from Hall, M. & Allinson, D. Analysis of the hygrothermal functional properties of stabilised rammed earth materials. Building and Environment 44, 1935\u20131942 (2009).",
+    "metadata": {
+     "public": true,
+     "category": "earth",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "Hall & Allinson (2009), Building and Environment 44, 1935-1942"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.8943124092796998,
+     "conductivity_dry": 0.866,
+     "density": 1980.0,
+     "specific_heat": 868.18,
+     "porosity": 0.302,
+     "diff_resist": 7.878,
+     "a_value": 0.348568501,
+     "hygric_capacity": 17.091937303973236,
+     "w_ref": 10.339044920442216,
+     "gab": {
+      "m0": 7.854497991351314,
+      "c": 7.555831664393616,
+      "k": 0.6976976017351907,
+      "r2": 0.9973742191264914,
+      "at_bound": []
+     },
+     "thermal_effusivity": 1239.8870158313339,
+     "thermal_diffusivity": 5.202526365265802e-07,
+     "thermal_depth_1e": 0.11961594613467226,
+     "thermal_depth_1pct": 0.5508517889081502,
+     "moisture_effusivity": 3.88273195792582e-07,
+     "moisture_diffusivity": 4.076068442905968e-09,
+     "moisture_depth_1e": 0.010587725393907187,
+     "moisture_depth_1pct": 0.048758277321450404,
+     "mbv_ideal": 1.8218693598040971,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "interpolated at 54% RH",
+      "diff_resist": "single value",
+      "a_value": "suction coefficient at free saturation",
+      "sorption_points": 4
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 1980.0, 
-  "identifier": "DB Cement Stabilized Rammed Earth (6% 703)", 
-  "display_name": "DB Cement Stabilized Rammed Earth (6%, 703)", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.86599999999999999, 
+  },
+  "type": "EnergyMaterial",
+  "density": 1980.0,
+  "identifier": "DB Cement Stabilized Rammed Earth (6% 703)",
+  "display_name": "DB Cement Stabilized Rammed Earth (6%, 703)",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.8943124092796998,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 868.17999999999995, 
-  "thickness": 0.29999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 868.18,
+  "thickness": 0.3
+ },
  "DB Cement Stabilized Rammed Earth (7%)": {
   "user_data": {
-   "info": "Source: Allinson, D. & Hall, M. Hygrothermal analysis of a stabilised rammed earth test building in the UK. Energy and Buildings 42, 845–852 (2010).\r\n", 
+   "info": "Source: Allinson, D. & Hall, M. Hygrothermal analysis of a stabilised rammed earth test building in the UK. Energy and Buildings 42, 845\u2013852 (2010).",
    "hygro_material": {
     "conductivity_w": [
-     0.0, 
-     59.0, 
-     118.0, 
-     177.0, 
-     236.0, 
+     0.0,
+     59.0,
+     118.0,
+     177.0,
+     236.0,
      295.0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.032368421052631581, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.03236842105263158,
     "suction_w": [
-     0.0, 
-     2.5347000000000004, 
-     10.138800000000002, 
-     22.812300000000000, 
-     40.555200000000006, 
-     63.367500000000000, 
-     91.249200000000002, 
-     124.20029999999998, 
-     162.22080000000003, 
-     205.31070000000003, 
-     253.47000000000000
-    ], 
+     0.0,
+     2.5347000000000004,
+     10.138800000000002,
+     22.8123,
+     40.555200000000006,
+     63.3675,
+     91.2492,
+     124.20029999999998,
+     162.22080000000003,
+     205.31070000000003,
+     253.47
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
-     14.340000000000000
-    ], 
-    "porosity": 0.29499999999999998, 
+     14.34
+    ],
+    "porosity": 0.295,
     "sorption_w": [
-     23.129999999999999, 
-     27.809999999999999, 
-     40.310000000000002, 
-     53.439999999999998, 
-     61.5, 
-     105.63000000000000, 
-     253.47000000000000
-    ], 
-    "identifier": "DB Cement Stabilized Rammed Earth (7%)", 
+     23.13,
+     27.81,
+     40.31,
+     53.44,
+     61.5,
+     105.63,
+     253.47
+    ],
+    "identifier": "DB Cement Stabilized Rammed Earth (7%)",
     "redist_coeff": [
-     0.0, 
-     5.0200781751165296e-11, 
-     6.176045405882679e-11, 
-     8.7238960131041573e-11, 
-     1.4148502642361641e-10, 
-     2.6345744773382193e-10, 
-     5.6326203545192707e-10, 
-     1.3826443402907428e-09, 
-     3.8968212086848341e-09, 
-     1.2609866253192591e-08, 
-     4.6850095472646118e-08
-    ], 
+     0.0,
+     5.0200781751165296e-11,
+     6.176045405882679e-11,
+     8.723896013104157e-11,
+     1.414850264236164e-10,
+     2.6345744773382193e-10,
+     5.632620354519271e-10,
+     1.3826443402907428e-09,
+     3.896821208684834e-09,
+     1.2609866253192591e-08,
+     4.685009547264612e-08
+    ],
     "conductivity": [
-     0.64300000000000002, 
-     0.73065443684210529, 
-     0.81830887368421068, 
-     0.90596331052631573, 
-     0.99361774736842112, 
+     0.643,
+     0.7306544368421053,
+     0.8183088736842107,
+     0.9059633105263157,
+     0.9936177473684211,
      1.0812721842105264
-    ], 
+    ],
     "sorption_rh": [
-     0.32850000000000001, 
-     0.43049999999999999, 
-     0.58150000000000002, 
-     0.75580000000000003, 
-     0.80000000000000004, 
-     0.94059999999999999, 
+     0.3285,
+     0.4305,
+     0.5815,
+     0.7558,
+     0.8,
+     0.9406,
      1.0
-    ], 
+    ],
     "redist_w": [
-     0.0, 
-     2.5347000000000004, 
-     10.138800000000002, 
-     22.812300000000000, 
-     40.555200000000006, 
-     63.367500000000000, 
-     91.249200000000002, 
-     124.20029999999998, 
-     162.22080000000003, 
-     205.31070000000003, 
-     253.47000000000000
-    ], 
+     0.0,
+     2.5347000000000004,
+     10.138800000000002,
+     22.8123,
+     40.555200000000006,
+     63.3675,
+     91.2492,
+     124.20029999999998,
+     162.22080000000003,
+     205.31070000000003,
+     253.47
+    ],
     "suction_coeff": [
-     0.0, 
-     5.0200781751165296e-10, 
-     6.1760454058826787e-10, 
-     8.723896013104157e-10, 
-     1.414850264236164e-09, 
-     2.6345744773382193e-09, 
-     5.6326203545192703e-09, 
-     1.3826443402907429e-08, 
-     3.8968212086848343e-08, 
-     1.2609866253192591e-07, 
-     4.6850095472646121e-07
-    ]
+     0.0,
+     5.02007817511653e-10,
+     6.176045405882679e-10,
+     8.723896013104157e-10,
+     1.414850264236164e-09,
+     2.6345744773382193e-09,
+     5.63262035451927e-09,
+     1.3826443402907429e-08,
+     3.896821208684834e-08,
+     1.260986625319259e-07,
+     4.685009547264612e-07
+    ],
+    "info": "Source: Allinson, D. & Hall, M. Hygrothermal analysis of a stabilised rammed earth test building in the UK. Energy and Buildings 42, 845\u2013852 (2010).",
+    "metadata": {
+     "public": true,
+     "category": "earth",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "Allinson & Hall (2010), Energy and Buildings 42, 845-852"
+     ],
+     "notes": ""
+    },
+    "scalars": {
+     "conductivity": 0.6963819735209391,
+     "conductivity_dry": 0.643,
+     "density": 1900.0,
+     "specific_heat": 868.0,
+     "porosity": 0.295,
+     "diff_resist": 14.34,
+     "a_value": 0.089,
+     "hygric_capacity": 70.06982476961785,
+     "w_ref": 35.93128369997705,
+     "gab": {
+      "m0": 28.0266722070289,
+      "c": 4.981771084297269,
+      "k": 0.7413280929789993,
+      "r2": 0.9938661705047298,
+      "at_bound": []
+     },
+     "thermal_effusivity": 1071.6683958812694,
+     "thermal_diffusivity": 4.2225441033285173e-07,
+     "thermal_depth_1e": 0.10776284092659993,
+     "thermal_depth_1pct": 0.49626622219255534,
+     "moisture_effusivity": 5.826941970602138e-07,
+     "moisture_diffusivity": 5.462212007599656e-10,
+     "moisture_depth_1e": 0.0038758433085426397,
+     "moisture_depth_1pct": 0.01784891805006201,
+     "mbv_ideal": 2.7341385273650562,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "interpolated at 54% RH",
+      "diff_resist": "single value",
+      "a_value": "suction coefficient at free saturation",
+      "sorption_points": 5
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 1900.0, 
-  "identifier": "DB Cement Stabilized Rammed Earth (7%)", 
-  "display_name": "DB Cement Stabilized Rammed Earth (7%)", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.64300000000000002, 
+  },
+  "type": "EnergyMaterial",
+  "density": 1900.0,
+  "identifier": "DB Cement Stabilized Rammed Earth (7%)",
+  "display_name": "DB Cement Stabilized Rammed Earth (7%)",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.6963819735209391,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 868.0, 
-  "thickness": 0.29999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 868.0,
+  "thickness": 0.3
+ },
  "DB Concrete": {
   "user_data": {
-   "info": "Source: MASEA, Beton", 
+   "info": "Source: MASEA, Beton | Manufacturer/origin: Benhomrani",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0.048003802281368822, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0.05331081052372125,
     "suction_w": [
-     0.0, 
-     1.4400000000000004, 
-     5.7600000000000016, 
-     12.959999999999999, 
-     23.040000000000006, 
-     36.0, 
-     51.839999999999996, 
-     70.559999999999988, 
-     92.160000000000025, 
-     116.64000000000001, 
+     0.0,
+     1.4400000000000004,
+     5.760000000000002,
+     12.959999999999999,
+     23.040000000000006,
+     36.0,
+     51.839999999999996,
+     70.55999999999999,
+     92.16000000000003,
+     116.64000000000001,
      144.0
-    ], 
+    ],
     "diff_rh": [
-     0.0
-    ], 
+     0.0,
+     0.2,
+     0.91
+    ],
     "diff_resist": [
-     76.099999999999994
-    ], 
-    "porosity": 0.17199999999999999, 
+     76.1,
+     76.1,
+     71.9
+    ],
+    "porosity": 0.172,
     "sorption_w": [
-     25.058139999999998, 
-     29.244185999999999, 
-     45.813952999999998, 
-     80.174419000000000, 
-     101.45348799999999, 
-     150.11627899999999, 
-     150.81395300000000
-    ], 
-    "identifier": "DB Concrete", 
+     25.058139999999998,
+     29.244186,
+     45.813953,
+     80.174419,
+     101.453488,
+     150.116279,
+     150.813953
+    ],
+    "identifier": "DB Concrete",
     "redist_coeff": [
-     0.0, 
-     3.0681644843982871e-12, 
-     3.7746669488708859e-12, 
-     5.3318587837267421e-12, 
-     8.6472624131399371e-12, 
-     1.610195610685618e-11, 
-     3.4425371723287465e-11, 
-     8.4504266894925063e-11, 
-     2.3816538343567287e-10, 
-     7.7068807379996458e-10, 
+     0.0,
+     3.068164484398287e-12,
+     3.774666948870886e-12,
+     5.331858783726742e-12,
+     8.647262413139937e-12,
+     1.610195610685618e-11,
+     3.4425371723287465e-11,
+     8.450426689492506e-11,
+     2.3816538343567287e-10,
+     7.706880737999646e-10,
      2.8633777006172837e-09
-    ], 
+    ],
     "conductivity": [
-     1.9399999999999999
-    ], 
+     1.94
+    ],
     "sorption_rh": [
-     0.065456674000000006, 
-     0.112529274, 
-     0.330327869, 
-     0.581850117, 
-     0.75468384099999997, 
-     0.96053864200000005, 
-     0.97388758799999997
-    ], 
+     0.065456674,
+     0.112529274,
+     0.330327869,
+     0.581850117,
+     0.754683841,
+     0.960538642,
+     0.973887588
+    ],
     "redist_w": [
-     0.0, 
-     1.4400000000000004, 
-     5.7600000000000016, 
-     12.959999999999999, 
-     23.040000000000006, 
-     36.0, 
-     51.839999999999996, 
-     70.559999999999988, 
-     92.160000000000025, 
-     116.64000000000001, 
+     0.0,
+     1.4400000000000004,
+     5.760000000000002,
+     12.959999999999999,
+     23.040000000000006,
+     36.0,
+     51.839999999999996,
+     70.55999999999999,
+     92.16000000000003,
+     116.64000000000001,
      144.0
-    ], 
+    ],
     "suction_coeff": [
-     0.0, 
-     3.0681644843982871e-11, 
-     3.7746669488708861e-11, 
-     5.3318587837267423e-11, 
-     8.6472624131399374e-11, 
-     1.610195610685618e-10, 
-     3.4425371723287463e-10, 
-     8.4504266894925068e-10, 
-     2.3816538343567287e-09, 
-     7.7068807379996458e-09, 
+     0.0,
+     3.068164484398287e-11,
+     3.774666948870886e-11,
+     5.331858783726742e-11,
+     8.647262413139937e-11,
+     1.610195610685618e-10,
+     3.4425371723287463e-10,
+     8.450426689492507e-10,
+     2.3816538343567287e-09,
+     7.706880737999646e-09,
      2.8633777006172837e-08
-    ]
+    ],
+    "info": "Source: MASEA, Beton | Manufacturer/origin: Benhomrani",
+    "metadata": {
+     "public": true,
+     "category": "cementitious",
+     "hygroscopic": true,
+     "capillary_active": true,
+     "estimated": [
+      "suction",
+      "redistribution"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Beton, data from TU Dresden (TUD)",
+      "Manufacturer/origin: Benhomrani"
+     ],
+     "notes": "Corrected values: hygro.diff_rh: Wet-cup value is missing; hygro.diff_resist: Wet-cup value is missing"
+    },
+    "scalars": {
+     "conductivity": 1.94,
+     "conductivity_dry": 1.94,
+     "density": 2104.0,
+     "specific_heat": 776.0,
+     "porosity": 0.172,
+     "diff_resist": 74.08873239436619,
+     "a_value": 0.0125,
+     "hygric_capacity": 112.05505503294796,
+     "w_ref": 70.13111435630273,
+     "gab": {
+      "m0": 43.216012658950454,
+      "c": 18.205421081158594,
+      "k": 0.7892828843887236,
+      "r2": 0.9868669523894885,
+      "at_bound": []
+     },
+     "thermal_effusivity": 1779.7319348710917,
+     "thermal_diffusivity": 1.188212927756654e-06,
+     "thermal_depth_1e": 0.1807711294515882,
+     "thermal_depth_1pct": 0.8324818158378477,
+     "moisture_effusivity": 3.2418237336652684e-07,
+     "moisture_diffusivity": 6.610968955594017e-11,
+     "moisture_depth_1e": 0.0013483868044104502,
+     "moisture_depth_1pct": 0.006209550710850761,
+     "mbv_ideal": 1.5211401132633398,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "interpolated at 54% RH",
+      "a_value": "MASEA",
+      "sorption_points": 5
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 2104.0, 
-  "identifier": "DB Concrete", 
-  "display_name": "DB Concrete", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 1.9399999999999999, 
+  },
+  "type": "EnergyMaterial",
+  "density": 2104.0,
+  "identifier": "DB Concrete",
+  "display_name": "DB Concrete",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 1.94,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 776.0, 
-  "thickness": 0.14999999999999999
- }, 
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 776.0,
+  "thickness": 0.15
+ },
  "DB Foamglass": {
   "user_data": {
-   "info": "Source: MASEA, Schaumglas einlagig_150_20°C (Specific heat capacity estimated from Ubakus)", 
+   "info": "Source: MASEA, Schaumglas einlagig_150_20\u00b0C (Specific heat capacity estimated from Ubakus) | Eichler, Friedrich, Bauphysikalische Entwurfslehre. Band 3: W\u00e4rmed\u00e4mmstoffe. 2., Verbesserte und erweiterte Auflage. Berlin: VEB Verlag f\u00fcr das Bauwesen. K\u00f6ln-Braunsfeld: Gemeinschaftsauflage mit der Verlagsgesellschaft Rudolf M\u00fcller, 1971",
    "hygro_material": {
     "conductivity_w": [
      0
-    ], 
-    "type": "HygroMaterial", 
-    "initial_w": 0, 
+    ],
+    "type": "HygroMaterial",
+    "initial_w": 0,
     "suction_w": [
      0
-    ], 
+    ],
     "diff_rh": [
      0.0
-    ], 
+    ],
     "diff_resist": [
      1000.0
-    ], 
-    "porosity": 0.94999999999999996, 
+    ],
+    "porosity": 0.95,
     "sorption_w": [
-     0.0, 
-     0.052197802197802241, 
-     0.11728395061728404, 
-     0.20070422535211285, 
-     0.31147540983606586, 
-     0.46568627450980432, 
-     0.56793478260869623, 
-     0.69512195121951281, 
-     0.85763888888888973, 
-     1.0725806451612911, 
-     1.3701923076923088, 
-     1.8095238095238115, 
-     2.5234375000000018, 
-     3.8863636363636402, 
-     4.3225000000000051, 
-     4.8555555555555614, 
-     5.5218750000000076, 
-     6.378571428571429, 
-     7.5208333333333330, 
-     9.1199999999999992, 
-     11.518749999999999, 
-     15.516666666666667, 
-     23.512499999999999, 
+     0.0,
+     0.05219780219780224,
+     0.11728395061728404,
+     0.20070422535211285,
+     0.31147540983606586,
+     0.4656862745098043,
+     0.5679347826086962,
+     0.6951219512195128,
+     0.8576388888888897,
+     1.0725806451612911,
+     1.3701923076923088,
+     1.8095238095238115,
+     2.5234375000000018,
+     3.8863636363636402,
+     4.322500000000005,
+     4.855555555555561,
+     5.521875000000008,
+     6.378571428571429,
+     7.520833333333333,
+     9.12,
+     11.518749999999999,
+     15.516666666666667,
+     23.5125,
      47.5
-    ], 
-    "identifier": "DB Foamglass", 
+    ],
+    "identifier": "DB Foamglass",
     "redist_coeff": [
      0
-    ], 
+    ],
     "conductivity": [
-     0.059999999999999998
-    ], 
+     0.056
+    ],
     "sorption_rh": [
-     0.0, 
-     0.10000000000000001, 
-     0.20000000000000001, 
-     0.29999999999999999, 
-     0.40000000000000002, 
-     0.5, 
-     0.55000000000000004, 
-     0.59999999999999998, 
-     0.65000000000000002, 
-     0.69999999999999996, 
-     0.75, 
-     0.80000000000000004, 
-     0.84999999999999998, 
-     0.90000000000000002, 
-     0.91000000000000003, 
-     0.92000000000000004, 
-     0.93000000000000005, 
-     0.93999999999999995, 
-     0.94999999999999996, 
-     0.95999999999999996, 
-     0.96999999999999997, 
-     0.97999999999999998, 
-     0.98999999999999999, 
+     0.0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.55,
+     0.6,
+     0.65,
+     0.7,
+     0.75,
+     0.8,
+     0.85,
+     0.9,
+     0.91,
+     0.92,
+     0.93,
+     0.94,
+     0.95,
+     0.96,
+     0.97,
+     0.98,
+     0.99,
      1.0
-    ], 
+    ],
     "redist_w": [
      0
-    ], 
+    ],
     "suction_coeff": [
      0
-    ]
+    ],
+    "info": "Source: MASEA, Schaumglas einlagig_150_20\u00b0C (Specific heat capacity estimated from Ubakus) | Eichler, Friedrich, Bauphysikalische Entwurfslehre. Band 3: W\u00e4rmed\u00e4mmstoffe. 2., Verbesserte und erweiterte Auflage. Berlin: VEB Verlag f\u00fcr das Bauwesen. K\u00f6ln-Braunsfeld: Gemeinschaftsauflage mit der Verlagsgesellschaft Rudolf M\u00fcller, 1971",
+    "metadata": {
+     "public": true,
+     "category": "insulation",
+     "hygroscopic": false,
+     "capillary_active": false,
+     "estimated": [
+      "sorption",
+      "specific_heat"
+     ],
+     "sources": [
+      "MASEA database (Fraunhofer IBP, ZUB, TU Dresden), https://www.masea-ensan.de, Schaumglas einlagig_150_20\u00b0C, data from Zentrum fuer Umweltbewusstes Bauen (ZUB)",
+      "Eichler, Friedrich, Bauphysikalische Entwurfslehre. Band 3: W\u00e4rmed\u00e4mmstoffe. 2., Verbesserte und erweiterte Auflage. Berlin: VEB Verlag f\u00fcr das Bauwesen. K\u00f6ln-Braunsfeld: Gemeinschaftsauflage mit der Verlagsgesellschaft Rudolf M\u00fcller, 1971"
+     ],
+     "notes": "Corrected values: conductivity: Rounded value; hygro.conductivity: Rounded value"
+    },
+    "scalars": {
+     "conductivity": 0.056,
+     "conductivity_dry": 0.056,
+     "density": 150.0,
+     "specific_heat": 1000.0,
+     "porosity": 0.95,
+     "diff_resist": 1000.0,
+     "a_value": null,
+     "hygric_capacity": null,
+     "w_ref": null,
+     "gab": null,
+     "thermal_effusivity": 91.6515138991168,
+     "thermal_diffusivity": 3.7333333333333334e-07,
+     "thermal_depth_1e": 0.10132819789547406,
+     "thermal_depth_1pct": 0.46663359594813847,
+     "moisture_effusivity": null,
+     "moisture_diffusivity": null,
+     "moisture_depth_1e": null,
+     "moisture_depth_1pct": null,
+     "mbv_ideal": null,
+     "methods": {
+      "rh": 0.54,
+      "temperature": 23.0,
+      "period_h": 24.0,
+      "conductivity": "dry",
+      "diff_resist": "single value",
+      "a_value": "not available",
+      "sorption_points": 13
+     }
+    }
    }
-  }, 
-  "type": "EnergyMaterial", 
-  "density": 150.0, 
-  "identifier": "DB Foamglass", 
-  "display_name": "DB Foamglass", 
-  "roughness": "MediumRough", 
-  "visible_absorptance": 0.69999999999999996, 
-  "solar_absorptance": 0.69999999999999996, 
-  "conductivity": 0.059999999999999998, 
+  },
+  "type": "EnergyMaterial",
+  "density": 150.0,
+  "identifier": "DB Foamglass",
+  "display_name": "DB Foamglass",
+  "roughness": "MediumRough",
+  "visible_absorptance": 0.7,
+  "solar_absorptance": 0.7,
+  "conductivity": 0.056,
   "properties": {
-   "type": "EnergyMaterialProperties", 
+   "type": "EnergyMaterialProperties",
    "ph": {
-    "user_data": {}, 
+    "user_data": {},
     "divisions": {
-     "cells": [], 
-     "steel_stud_spacing_mm": null, 
-     "column_widths": [], 
+     "cells": [],
+     "steel_stud_spacing_mm": null,
+     "column_widths": [],
      "row_heights": []
-    }, 
+    },
     "id_num": 0
    }
-  }, 
-  "thermal_absorptance": 0.90000000000000002, 
-  "specific_heat": 1000.0, 
-  "thickness": 0.20000000000000001
+  },
+  "thermal_absorptance": 0.9,
+  "specific_heat": 1000.0,
+  "thickness": 0.2
  }
 }

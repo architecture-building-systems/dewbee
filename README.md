@@ -42,7 +42,7 @@ Development mode:
 
 - creates a junction from Rhino's scripts folder to the local `dewbee` package, ahead of Ladybug Tools site-packages in IronPython's import order;
 - copies `grasshopper/user_objects` into Grasshopper's local `UserObjects/dewbee` folder;
-- copies `resources/standards/dewbee_materials.json` into Ladybug Tools' custom constructions folder; and
+- copies `resources/standards/full_dewbee_materials.json` into Ladybug Tools' custom constructions folder, as `dewbee_materials.json`. If the full library does not exist, it copies the public one; and
 - writes `%APPDATA%/ladybug_tools/dewbee/dev_mode/active.json`, which controls the `DEV` component message.
 
 To confirm which backend is running:
@@ -68,6 +68,19 @@ Python edits under the local `dewbee` package propagate directly through the jun
 
 The `.ghuser` metadata is saved with the numeric `dewbee.__version__` read directly from the selected repository, not `DEV`. The component code changes the visible message to `DEV` only at runtime when the development marker is active.
 
+### Material libraries
+
+- `resources/standards/dewbee_materials.json` is the public library, distributed with Dewbee.
+- `resources/standards/full_dewbee_materials.json` also includes materials that cannot be redistributed. It is ignored by Git and must never be committed.
+
+Hygrothermal properties are stored in `user_data["hygro_material"]`. Besides the EnergyPlus inputs, each material has the following fields, which are never written to the IDF:
+
+- `info`: text about the source. A copy is kept in `user_data["info"]`.
+- `metadata`: `public`, `category`, `hygroscopic`, `capillary_active`, `estimated` (list of properties that do not come from the source), `sources`, and `notes`.
+- `scalars`: descriptors calculated from the tabulated properties at 54% RH (e.g., hygric capacity, effusivities, penetration depths, ideal MBV). They are empty for materials created in Grasshopper, since the calculation needs SciPy.
+
+`dewbee.masea` has the functions to read MASEA XML files and convert them to Dewbee's units.
+
 ### Update development materials
 
 Use the `DB DEV Materials` Grasshopper definition when creating or editing materials. Its `DB Dump or Merge Objects` component updates both:
@@ -76,6 +89,8 @@ Use the `DB DEV Materials` Grasshopper definition when creating or editing mater
 - `%APPDATA%/ladybug_tools/standards/constructions/dewbee_materials.json`.
 
 Running `DB Development Mode` again also refreshes the Ladybug Tools custom material file from the repository copy.
+
+Dumping a material that already exists replaces it, including its `metadata` and `scalars`.
 
 ### Return to release mode
 

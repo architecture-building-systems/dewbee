@@ -167,7 +167,8 @@ except ImportError as e:
     raise ImportError('\nFailed to import ladybug_rhino:\n\t{}'.format(e))
 
 if all_required_inputs(ghenv.Component):
-    # Set defaults
+    # Set defaults and keep track of the properties that are not provided
+    estimated = []
     if not _initial_w_:
         _initial_w_ = 0
     # Create artificial sorption curve
@@ -176,6 +177,7 @@ if all_required_inputs(ghenv.Component):
         w_f = _porosity*0.05*1000 # assume w_f = 0.05*w_max 
         b = 1.01 # keeps the curve very steep
         _sorption_w_ = [w_f*(b-1)*rh/(b-rh) for rh in _sorption_rh_]
+        estimated.append('sorption')
     if not _suction_w_ and not _suction_coeff_:
         _suction_w_ = [0]
         _suction_coeff_ = [0]
@@ -203,6 +205,12 @@ if all_required_inputs(ghenv.Component):
         _diff_resist,
         _conductivity_w_,
         _conductivity_,
+        info=_info_,
+        metadata={
+            'hygroscopic': 'sorption' not in estimated and max(_sorption_w_) > 0,
+            'capillary_active': max(_suction_coeff_) > 0,
+            'estimated': estimated
+            }
         )
 
     #Check if corresponding lists match

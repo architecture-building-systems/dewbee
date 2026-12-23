@@ -1,10 +1,47 @@
 from honeybee_energy.writer import generate_idf_string
 from honeybee_energy.material._base import _EnergyMaterialOpaqueBase
 
+def default_metadata():
+    """Return a new metadata dictionary with default values.
+
+    Keys:
+        public: True if the material can be distributed with Dewbee.
+        category: Type of material (e.g., "earth", "wood", "insulation").
+        hygroscopic: True if the material has a non-synthetic sorption isotherm.
+            None if unknown.
+        capillary_active: True if the material has liquid transport coefficients
+            above zero. None if unknown.
+        estimated: List of properties that were estimated instead of taken from
+            the source (e.g., "sorption", "suction", "redistribution").
+        sources: List of all references for the material data.
+        notes: Text about how the material was extracted or corrected.
+    """
+    return {
+        'public': False,
+        'category': '',
+        'hygroscopic': None,
+        'capillary_active': None,
+        'estimated': [],
+        'sources': [],
+        'notes': ''
+    }
+
+
 class HygroMaterial(_EnergyMaterialOpaqueBase):
+    """Hygrothermal properties of a material.
+
+    info, metadata, and scalars describe the material. They are stored in the
+    dictionary representation, but never written to the IDF.
+
+    Args:
+        info: Text describing the material (e.g., its source).
+        metadata: Dictionary with any of the keys in default_metadata().
+        scalars: Dictionary with scalar descriptors derived from the tabulated
+            properties (e.g., hygric capacity at 54% RH). Empty if not calculated.
+    """
     def __init__(self, identifier, porosity, initial_w, sorption_w, sorption_rh,
                  suction_w, suction_coeff, redist_w, redist_coeff, diff_rh, diff_resist,
-                 conductivity_w, conductivity):
+                 conductivity_w, conductivity, info='', metadata=None, scalars=None):
 
         # Initialize base class
         _EnergyMaterialOpaqueBase.__init__(self, identifier)
@@ -22,6 +59,10 @@ class HygroMaterial(_EnergyMaterialOpaqueBase):
         self.diff_resist = diff_resist
         self.conductivity_w = conductivity_w
         self.conductivity = conductivity
+        self.info = info or ''
+        self.metadata = default_metadata()
+        self.metadata.update(metadata or {})
+        self.scalars = dict(scalars or {})
     
     # Check if corresponding lists have the same length
     def values_compatible(self):
@@ -67,7 +108,10 @@ class HygroMaterial(_EnergyMaterialOpaqueBase):
             'diff_rh': self.diff_rh,
             'diff_resist': self.diff_resist,
             'conductivity_w': self.conductivity_w,
-            'conductivity': self.conductivity
+            'conductivity': self.conductivity,
+            'info': self.info,
+            'metadata': self.metadata,
+            'scalars': self.scalars
         }
 
     def to_idf(self):
@@ -158,7 +202,10 @@ class HygroMaterial(_EnergyMaterialOpaqueBase):
                 "diff_rh": [0.60, 0.70, 0.80],
                 "diff_resist": [7, 8, 8.5],
                 "conductivity_w": [0, 5, 6],
-                "conductivity": [0.8, 0.9, 1.0]
+                "conductivity": [0.8, 0.9, 1.0],
+                "info": 'Source: ...',  # optional
+                "metadata": {"public": False},  # optional
+                "scalars": {}  # optional
             }
         """
 
@@ -178,7 +225,10 @@ class HygroMaterial(_EnergyMaterialOpaqueBase):
             diff_rh=data['diff_rh'],
             diff_resist=data['diff_resist'],
             conductivity_w=data['conductivity_w'],
-            conductivity=data['conductivity']
+            conductivity=data['conductivity'],
+            info=data.get('info', ''),
+            metadata=data.get('metadata'),
+            scalars=data.get('scalars')
         )
         return new_obj
     

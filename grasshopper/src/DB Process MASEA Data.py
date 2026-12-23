@@ -54,8 +54,10 @@ ghenv.Component.SubCategory = "1 :: Constructions"
 # Import dewbee dependencies
 try:
     import dewbee.utils as utils
+    import dewbee.masea as masea
     reload(utils)
-    from dewbee.utils import suction, moisture_grid
+    reload(masea)
+    from dewbee.masea import a_value_to_si, liquid_coefficients, sorption_from_masea
 except Exception as e:
     raise ImportError('Failed to import dewbee:\n\t{}'.format(e))
 
@@ -65,22 +67,11 @@ except ImportError as e:
     raise ImportError('\nFailed to import ladybug_rhino:\n\t{}'.format(e))
 
 if all_required_inputs(ghenv.Component):
-    # Convert (kg/m2h1/2) to (kg/m2s1/2)
-    A_SI = _absorpt_coeff/60
-
-    n_steps = 10
-    suction_w = moisture_grid(_w_f, n_steps)
-    suction_coeff = [suction(A_SI, _w_f, w) for w in suction_w]
-    
-    redist_w = suction_w
-    redist_coeff = [v/10 for v in suction_coeff]
+    suction_w, suction_coeff, redist_w, redist_coeff = liquid_coefficients(
+        a_value_to_si(_absorpt_coeff), _w_f)
     
     initial_w = _w_80/_density
     
-    sorption_w = [v*1000 for v in _sorption_w_m3m3]
-    sorption_rh = _sorption_rh
-    
-    # Add w_f(RH=100%) if not already given
-    if sorption_rh[-1] != 1 and _w_f > sorption_w[-1]:
-        sorption_rh.append(1)
-        sorption_w.append(_w_f)
+    # Sort by RH and add w_f(RH=100%) if not already given
+    sorption_rh, sorption_w = sorption_from_masea(
+        _sorption_rh, _sorption_w_m3m3, _w_f)

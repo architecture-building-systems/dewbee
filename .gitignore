@@ -1,3 +1,6 @@
+# Material library with non-public materials
+resources/standards/full_dewbee_materials.json
+
 dist/
 build/
 *.egg-info/

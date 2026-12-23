@@ -4,7 +4,8 @@ Activate or refresh Dewbee development mode from a local repository.
 This component uses the local checkout as the source of truth for:
   1. the Dewbee Python package;
   2. Grasshopper .ghuser components; and
-  3. dewbee_materials.json.
+  3. full_dewbee_materials.json if it exists (includes non-public materials),
+     otherwise dewbee_materials.json.
 
 Run DB Installer and Updater to return to a coherent released installation.
 -
@@ -63,6 +64,10 @@ DEFAULT_REPO = r"C:\Users\gzorzeto\Documents\GitHub_repos\dewbee_main"
 REPO_GHUSER_SUBFOLDER = os.path.join("grasshopper", "user_objects")
 REPO_MATERIAL_FILE = os.path.join(
     "resources", "standards", "dewbee_materials.json"
+)
+# Local superset of the public library. It is ignored by Git.
+REPO_FULL_MATERIAL_FILE = os.path.join(
+    "resources", "standards", "full_dewbee_materials.json"
 )
 GHUSER_TARGET_FOLDER_NAME = "dewbee"
 
@@ -218,12 +223,16 @@ def ensure_honeybee_standard_folders():
 def install_local_assets(repo_dir):
     gh_source = os.path.join(repo_dir, REPO_GHUSER_SUBFOLDER)
     gh_target = get_ghuser_target_folder()
-    material_source = os.path.join(repo_dir, REPO_MATERIAL_FILE)
+    material_source = os.path.join(repo_dir, REPO_FULL_MATERIAL_FILE)
+    if not os.path.isfile(material_source):
+        material_source = os.path.join(repo_dir, REPO_MATERIAL_FILE)
 
     replace_directory(gh_source, gh_target)
     ensure_honeybee_standard_folders()
 
     # Copy, do not move: the repository file remains the development source.
+    # Both libraries use the same target, since Honeybee loads every JSON in the
+    # folder and materials with the same identifier would overwrite each other.
     shutil.copy2(material_source, MATERIAL_TARGET)
     return gh_source, gh_target, material_source
 

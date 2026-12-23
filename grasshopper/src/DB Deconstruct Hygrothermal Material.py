@@ -111,7 +111,8 @@ if all_required_inputs(ghenv.Component):
         conductivity_w = hygro_mat.conductivity_w
         conductivity = hygro_mat.conductivity
         
-        info = _mat.user_data["info"]
+        # Older materials only have info in user_data
+        info = hygro_mat.info or _mat.user_data.get("info", "")
     else:
         msg = "{} is not a hygrothermal material".format(_mat.identifier)
         raise TypeError (msg)
